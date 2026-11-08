@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-11-01T12:53:32.244061",
+  "last_updated": "2026-11-08T12:57:33.490245",
   "version": "1.0.0",
   "total_invaders": 4511,
   "total_cities": 90,
   "with_coordinates": 4510,
   "without_coordinates": 1,
   "status_counts": {
-    "OK": 2516,
-    "destroyed": 1508,
+    "OK": 2515,
+    "destroyed": 1510,
     "a little damaged": 222,
-    "damaged": 217,
+    "damaged": 216,
     "hidden": 25,
     "unknown": 23
   },
