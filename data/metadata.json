@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-11-08T12:57:33.490245",
+  "last_updated": "2026-11-15T13:39:14.952714",
   "version": "1.0.0",
-  "total_invaders": 4511,
+  "total_invaders": 4515,
   "total_cities": 90,
-  "with_coordinates": 4510,
+  "with_coordinates": 4514,
   "without_coordinates": 1,
   "status_counts": {
-    "OK": 2515,
-    "destroyed": 1510,
-    "a little damaged": 222,
-    "damaged": 216,
+    "OK": 2540,
+    "destroyed": 1484,
+    "a little damaged": 223,
+    "damaged": 221,
     "hidden": 25,
-    "unknown": 23
+    "unknown": 22
   },
   "cities": {
     "PA": 1598,
@@ -22,7 +22,7 @@
     "HK": 132,
     "MARS": 97,
     "MIA": 85,
-    "LAP": 78,
+    "LAP": 82,
     "ROM": 75,
     "BAB": 60,
     "DJBA": 58,
