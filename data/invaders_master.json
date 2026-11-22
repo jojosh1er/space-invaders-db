@@ -2141,7 +2141,7 @@
     "image_lieu": "https://www.invader-spotter.art/photos/BAB/BAB_42-novembre2024.jpg",
     "city": "BAB",
     "landing_date": "13/11/2024",
-    "status_date": "avril 2026",
+    "status_date": "octobre 2026",
     "status_source": "report",
     "status_updated": "2026-05-03T05:22:11.121939",
     "previous_status": "hidden",
@@ -3087,15 +3087,18 @@
     "lat": "13.7270608192",
     "lng": "100.5336485752",
     "points": "10",
-    "status": "destroyed",
+    "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BGK/BGK_03-grosplan.png",
-    "image_lieu": "https://www.invader-spotter.art/photos/BGK/BGK_03-juin2024.jpg",
+    "image_lieu": "https://www.invader-spotter.art/images/BGK/BGK_03-archive.jpg",
     "city": "BGK",
     "landing_date": "08/07/2005",
-    "status_date": "juin 2024",
+    "status_date": "novembre 2026",
     "status_source": "report",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "destroyed",
+    "previous_status_date": "juin 2024",
+    "status_updated": "2026-11-22T14:15:24.876483"
   },
   {
     "id": "BGK_04",
@@ -3291,15 +3294,18 @@
     "lat": "13.744242988",
     "lng": "100.5430428806",
     "points": "10",
-    "status": "destroyed",
+    "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BGK/BGK_16-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BGK/BGK_16-aout2020.jpg",
     "city": "BGK",
     "landing_date": "10/07/2005",
-    "status_date": "avril 2024",
+    "status_date": "novembre 2026",
     "status_source": "report",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "destroyed",
+    "previous_status_date": "avril 2024",
+    "status_updated": "2026-11-22T14:15:24.876558"
   },
   {
     "id": "BGK_17",
@@ -3370,15 +3376,18 @@
     "lat": "13.7533225381",
     "lng": "100.5443650587",
     "points": "10",
-    "status": "destroyed",
+    "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BGK/BGK_21-grosplan.png",
-    "image_lieu": "https://www.invader-spotter.art/photos/BGK/BGK_21-novembre2024.jpg",
+    "image_lieu": "https://www.invader-spotter.art/images/BGK/BGK_21-archive.jpg",
     "city": "BGK",
     "landing_date": "12/07/2005",
-    "status_date": "novembre 2024",
+    "status_date": "novembre 2026",
     "status_source": "report",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "destroyed",
+    "previous_status_date": "novembre 2024",
+    "status_updated": "2026-11-22T14:15:24.876589"
   },
   {
     "id": "BGK_22",
@@ -3559,15 +3568,18 @@
     "lat": "13.725108328",
     "lng": "100.5795200355",
     "points": "10",
-    "status": "destroyed",
+    "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BGK/BGK_33-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BGK/BGK_33-aout2020.jpg",
     "city": "BGK",
     "landing_date": "17/07/2005",
-    "status_date": "juin 2024",
+    "status_date": "novembre 2026",
     "status_source": "report",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "destroyed",
+    "previous_status_date": "juin 2024",
+    "status_updated": "2026-11-22T14:15:24.876646"
   },
   {
     "id": "BGK_34",
@@ -3751,15 +3763,18 @@
     "lat": "13.7403125858",
     "lng": "100.5142872513",
     "points": "10",
-    "status": "destroyed",
+    "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BGK/BGK_45-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BGK/BGK_45-novembre2022.jpg",
     "city": "BGK",
     "landing_date": "20/07/2005",
-    "status_date": "février 2024",
+    "status_date": "novembre 2026",
     "status_source": "report",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "destroyed",
+    "previous_status_date": "février 2024",
+    "status_updated": "2026-11-22T14:15:24.876701"
   },
   {
     "id": "BGK_46",
@@ -14949,11 +14964,11 @@
     "landing_date": "10/02/2007",
     "status_date": "novembre 2026",
     "status_source": "report",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.225116",
     "previous_status": "OK",
     "previous_status_date": "juin 2017",
-    "status_updated": "2026-11-15T13:39:14.225116"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "KLN_05",
@@ -15072,11 +15087,11 @@
     "landing_date": "12/02/2007",
     "status_date": "novembre 2026",
     "status_source": "report",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.225168",
     "previous_status": "OK",
     "previous_status_date": "mars 2019",
-    "status_updated": "2026-11-15T13:39:14.225168"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "KLN_13",
@@ -15120,11 +15135,11 @@
     "landing_date": "12/02/2007",
     "status_date": "novembre 2026",
     "status_source": "report",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.225184",
     "previous_status": "OK",
     "previous_status_date": "juin 2017",
-    "status_updated": "2026-11-15T13:39:14.225184"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "KLN_16",
@@ -15243,11 +15258,11 @@
     "landing_date": "13/02/2007",
     "status_date": "novembre 2026",
     "status_source": "report",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.225807",
     "previous_status": "OK",
     "previous_status_date": "juin 2017",
-    "status_updated": "2026-11-15T13:39:14.225807"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "KLN_24",
@@ -19229,11 +19244,11 @@
     "landing_date": "03/12/2009",
     "status_date": "novembre 2026",
     "status_source": "FlashInvaders",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.226986",
     "previous_status": "OK",
     "previous_status_date": "octobre 2024",
-    "status_updated": "2026-11-15T13:39:14.226986"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "LDN_122",
@@ -27036,11 +27051,11 @@
     "landing_date": "02/12/2012",
     "status_date": "novembre 2026",
     "status_source": "report",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.229342",
     "previous_status": "OK",
     "previous_status_date": "septembre 2021",
-    "status_updated": "2026-11-15T13:39:14.229342"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "MIA_82",
@@ -27116,12 +27131,12 @@
     "landing_date": "29/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Brady Lane, Melbourne VIC 3000",
+    "status_updated": "2026-11-15T13:39:14.229365",
     "previous_status": "destroyed",
     "previous_status_date": "décembre 2023",
-    "status_updated": "2026-11-15T13:39:14.229365"
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Brady Lane, Melbourne VIC 3000"
   },
   {
     "id": "MLB_02",
@@ -27166,12 +27181,12 @@
     "landing_date": "29/10/2002",
     "status_date": "novembre 2026",
     "status_source": "report",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Croft Alley, Melbourne VIC 3000",
+    "status_updated": "2026-11-15T13:39:14.229382",
     "previous_status": "destroyed",
     "previous_status_date": "décembre 2023",
-    "status_updated": "2026-11-15T13:39:14.229382"
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Croft Alley, Melbourne VIC 3000"
   },
   {
     "id": "MLB_05",
@@ -27244,11 +27259,11 @@
     "landing_date": "30/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.229407",
     "previous_status": "destroyed",
     "previous_status_date": "janvier 2024",
-    "status_updated": "2026-11-15T13:39:14.229407"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "MLB_10",
@@ -27277,12 +27292,12 @@
     "landing_date": "30/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "instagram_geotag",
-    "geo_confidence": "high",
-    "address": "Friends of the Earth (Friends of the Earth, 312, Smith Street, Collingwood, Melbourne, City of Yarra, )",
+    "status_updated": "2026-11-15T13:39:14.229418",
     "previous_status": "destroyed",
     "previous_status_date": "décembre 2023",
-    "status_updated": "2026-11-15T13:39:14.229418"
+    "geo_source": "instagram_geotag",
+    "geo_confidence": "high",
+    "address": "Friends of the Earth (Friends of the Earth, 312, Smith Street, Collingwood, Melbourne, City of Yarra, )"
   },
   {
     "id": "MLB_12",
@@ -27326,12 +27341,12 @@
     "landing_date": "01/11/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "instagram_geotag",
-    "geo_confidence": "high",
-    "address": "Beyond (Beyond Rest Moonee Ponds, 14, Hinkins Street, Moonee Ponds, Melbourne, City of M)",
+    "status_updated": "2026-11-15T13:39:14.229436",
     "previous_status": "destroyed",
     "previous_status_date": "décembre 2023",
-    "status_updated": "2026-11-15T13:39:14.229436"
+    "geo_source": "instagram_geotag",
+    "geo_confidence": "high",
+    "address": "Beyond (Beyond Rest Moonee Ponds, 14, Hinkins Street, Moonee Ponds, Melbourne, City of M)"
   },
   {
     "id": "MLB_15",
@@ -27345,12 +27360,12 @@
     "landing_date": "01/11/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "9 Hosier Lane, Melbourne VIC 3000",
+    "status_updated": "2026-11-15T13:39:14.229441",
     "previous_status": "destroyed",
     "previous_status_date": "décembre 2023",
-    "status_updated": "2026-11-15T13:39:14.229441"
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "9 Hosier Lane, Melbourne VIC 3000"
   },
   {
     "id": "MLB_16",
@@ -27377,12 +27392,12 @@
     "image_lieu": "https://www.invader-spotter.art/images/MLB/MLB_17-novembre2026.jpg",
     "city": "MLB",
     "landing_date": "01/11/2002",
+    "status_date": "novembre 2026",
+    "status_source": "Instagram",
+    "status_updated": "2026-11-15T13:39:14.229463",
     "previous_status": "unknown",
     "geo_source": "instagram_geotag",
-    "geo_confidence": "medium",
-    "status_updated": "2026-11-15T13:39:14.229463",
-    "status_date": "novembre 2026",
-    "status_source": "Instagram"
+    "geo_confidence": "medium"
   },
   {
     "id": "MLB_18",
@@ -27444,12 +27459,12 @@
     "landing_date": "03/11/2002",
     "status_date": "novembre 2026",
     "status_source": "FlashInvaders",
-    "geo_source": "instagram_geotag",
-    "geo_confidence": "high",
-    "address": "Federation Square (Federation Square, Swanston Street, Melbourne, City of Melbourne, Victoria, 3000)",
+    "status_updated": "2026-11-15T13:39:14.229484",
     "previous_status": "destroyed",
     "previous_status_date": "décembre 2023",
-    "status_updated": "2026-11-15T13:39:14.229484"
+    "geo_source": "instagram_geotag",
+    "geo_confidence": "high",
+    "address": "Federation Square (Federation Square, Swanston Street, Melbourne, City of Melbourne, Victoria, 3000)"
   },
   {
     "id": "MLB_22",
@@ -34222,11 +34237,11 @@
     "landing_date": "10/02/2013",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
+    "status_updated": "2026-11-15T13:39:14.231500",
     "previous_status": "destroyed",
     "previous_status_date": "août 2025",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high",
-    "status_updated": "2026-11-15T13:39:14.231500"
+    "geo_confidence": "high"
   },
   {
     "id": "PA_104",
@@ -37294,11 +37309,11 @@
     "landing_date": "08/08/2016",
     "status_date": "novembre 2026",
     "status_source": "report",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.232396",
     "previous_status": "OK",
     "previous_status_date": "novembre 2019",
-    "status_updated": "2026-11-15T13:39:14.232396"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PA_1223",
@@ -38403,11 +38418,11 @@
     "landing_date": "20/07/2017",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
+    "status_updated": "2026-11-15T13:39:14.232736",
     "previous_status": "destroyed",
     "previous_status_date": "septembre 2026",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high",
-    "status_updated": "2026-11-15T13:39:14.232736"
+    "geo_confidence": "high"
   },
   {
     "id": "PA_1289",
@@ -50133,11 +50148,11 @@
     "landing_date": "07/06/1998",
     "status_date": "novembre 2026",
     "status_source": "report",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.236296",
     "previous_status": "OK",
     "previous_status_date": "août 2026",
-    "status_updated": "2026-11-15T13:39:14.236296"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PA_590",
@@ -53122,11 +53137,11 @@
     "landing_date": "27/04/2008",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.237222",
     "previous_status": "destroyed",
     "previous_status_date": "juin 2024",
-    "status_updated": "2026-11-15T13:39:14.237222"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PA_769",
@@ -56653,11 +56668,11 @@
     "landing_date": "08/05/2011",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238297",
     "previous_status": "destroyed",
     "previous_status_date": "juillet 2023",
-    "status_updated": "2026-11-15T13:39:14.238297"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PA_98",
@@ -57934,18 +57949,18 @@
     "lat": "-31.9511603796",
     "lng": "115.8554314925",
     "points": "10",
-    "status": "OK",
+    "status": "destroyed",
     "image_invader": "https://www.invader-spotter.art/grosplan/PRT/PRT_02-grosplan.png",
-    "image_lieu": "https://www.invader-spotter.art/images/PRT/PRT_02-novembre2026.jpg",
+    "image_lieu": "https://www.invader-spotter.art/photos/PRT/PRT_02-novembre2026-2.jpg",
     "city": "PRT",
     "landing_date": "20/10/2002",
     "status_date": "novembre 2026",
-    "status_source": "Instagram",
+    "status_source": "report",
+    "status_updated": "2026-11-22T14:15:24.893528",
+    "previous_status": "OK",
+    "previous_status_date": "novembre 2026",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high",
-    "previous_status": "destroyed",
-    "previous_status_date": "novembre 2023",
-    "status_updated": "2026-11-15T13:39:14.238715"
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_03",
@@ -57959,11 +57974,11 @@
     "landing_date": "20/10/2002",
     "status_date": "novembre 2026",
     "status_source": "FlashInvaders",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238721",
     "previous_status": "destroyed",
     "previous_status_date": "décembre 2020",
-    "status_updated": "2026-11-15T13:39:14.238721"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_04",
@@ -57977,11 +57992,11 @@
     "landing_date": "20/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238729",
     "previous_status": "destroyed",
     "previous_status_date": "novembre 2023",
-    "status_updated": "2026-11-15T13:39:14.238729"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_05",
@@ -57995,11 +58010,11 @@
     "landing_date": "21/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238735",
     "previous_status": "destroyed",
     "previous_status_date": "novembre 2025",
-    "status_updated": "2026-11-15T13:39:14.238735"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_06",
@@ -58013,11 +58028,11 @@
     "landing_date": "21/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238741",
     "previous_status": "destroyed",
     "previous_status_date": "novembre 2025",
-    "status_updated": "2026-11-15T13:39:14.238741"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_07",
@@ -58031,11 +58046,11 @@
     "landing_date": "21/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238746",
     "previous_status": "destroyed",
     "previous_status_date": "février 2019",
-    "status_updated": "2026-11-15T13:39:14.238746"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_08",
@@ -58049,11 +58064,11 @@
     "landing_date": "21/10/2002",
     "status_date": "novembre 2026",
     "status_source": "FlashInvaders",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238752",
     "previous_status": "destroyed",
     "previous_status_date": "novembre 2023",
-    "status_updated": "2026-11-15T13:39:14.238752"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_09",
@@ -58082,11 +58097,11 @@
     "landing_date": "22/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238762",
     "previous_status": "destroyed",
     "previous_status_date": "novembre 2025",
-    "status_updated": "2026-11-15T13:39:14.238762"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_11",
@@ -58100,11 +58115,11 @@
     "landing_date": "22/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238768",
     "previous_status": "destroyed",
     "previous_status_date": "novembre 2025",
-    "status_updated": "2026-11-15T13:39:14.238768"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_12",
@@ -58118,11 +58133,11 @@
     "landing_date": "22/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238774",
     "previous_status": "destroyed",
     "previous_status_date": "novembre 2025",
-    "status_updated": "2026-11-15T13:39:14.238774"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_13",
@@ -58136,11 +58151,11 @@
     "landing_date": "23/10/2002",
     "status_date": "novembre 2026",
     "status_source": "FlashInvaders",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238780",
     "previous_status": "destroyed",
     "previous_status_date": "décembre 2020",
-    "status_updated": "2026-11-15T13:39:14.238780"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_14",
@@ -58154,11 +58169,11 @@
     "landing_date": "23/10/2002",
     "status_date": "novembre 2026",
     "status_source": "FlashInvaders",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238788",
     "previous_status": "destroyed",
     "previous_status_date": "février 2019",
-    "status_updated": "2026-11-15T13:39:14.238788"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_15",
@@ -58232,11 +58247,11 @@
     "landing_date": "25/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238814",
     "previous_status": "destroyed",
     "previous_status_date": "novembre 2025",
-    "status_updated": "2026-11-15T13:39:14.238814"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_20",
@@ -58250,11 +58265,11 @@
     "landing_date": "25/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238819",
     "previous_status": "destroyed",
     "previous_status_date": "novembre 2025",
-    "status_updated": "2026-11-15T13:39:14.238819"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_21",
@@ -58328,11 +58343,11 @@
     "landing_date": "26/10/2002",
     "status_date": "novembre 2026",
     "status_source": "FlashInvaders",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238845",
     "previous_status": "destroyed",
     "previous_status_date": "décembre 2020",
-    "status_updated": "2026-11-15T13:39:14.238845"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "PRT_26",
@@ -58346,11 +58361,11 @@
     "landing_date": "27/10/2002",
     "status_date": "novembre 2026",
     "status_source": "Instagram",
-    "geo_source": "flashinvaders",
-    "geo_confidence": "high",
+    "status_updated": "2026-11-15T13:39:14.238852",
     "previous_status": "destroyed",
     "previous_status_date": "novembre 2025",
-    "status_updated": "2026-11-15T13:39:14.238852"
+    "geo_source": "flashinvaders",
+    "geo_confidence": "high"
   },
   {
     "id": "RA_01",
@@ -68107,12 +68122,7 @@
     "previous_status": "damaged",
     "geo_source": "vision",
     "geo_confidence": "medium",
-    "location_unknown": false,
-    "geo_search_exhausted": false,
-    "address": "Koskikatu 24, 96200 Rovaniemi",
-    "geo_hint": "cross-check: 0.1km du quartier Centrum, Rovaniemi | quartier probable: Centrum, Rovaniemi",
-    "preserved": true,
-    "preserved_date": "2026-11-15T13:47:36.945756"
+    "address": "Koskikatu 24, 96200 Rovaniemi"
   },
   {
     "id": "LAP_14",
@@ -68351,12 +68361,7 @@
     "status_source": "report",
     "geo_source": "city_center",
     "geo_confidence": "low",
-    "location_unknown": true,
-    "geo_search_exhausted": true,
-    "geo_search_date": "2026-11-15T13:42:55.688658",
-    "geo_hint": "Skeppsbrogatan, 972 31 Luleå | quartier: Centrum, Luleå | Bâtiment jaune pâle de style fonctionnaliste nordique, typique des villes suédoi",
-    "preserved": true,
-    "preserved_date": "2026-11-15T13:47:36.945771"
+    "location_unknown": true
   },
   {
     "id": "LAP_86",
@@ -68676,12 +68681,7 @@
     "status_source": "report",
     "geo_source": "vision_district",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "geo_search_exhausted": false,
-    "address": "~Rovaniemi centre, Lapland",
-    "geo_hint": "Jätkänkynttilä bridge, 96200 Rovaniemi, Finland | quartier: Rovaniemi centre | Pont routier moderne en acier et béton au-dessus d'une rivière",
-    "preserved": true,
-    "preserved_date": "2026-11-15T13:47:36.945776"
+    "address": "~Rovaniemi centre, Lapland"
   },
   {
     "id": "LAP_74",
@@ -68717,81 +68717,66 @@
   },
   {
     "id": "LAP_13",
-    "status": "OK",
-    "city": "LAP",
-    "points": 0,
-    "missing_from_github": true,
-    "added_date": "2026-11-15T13:39:14.244220",
-    "image_invader": "https://www.invader-spotter.art/grosplan/LAP/LAP_13-grosplan.png",
-    "image_lieu": "https://www.invader-spotter.art/images/LAP/LAP_13-octobre2026.jpg",
     "lat": 66.5025537,
     "lng": 25.7303912,
+    "points": 0,
+    "status": "OK",
+    "image_invader": "https://www.invader-spotter.art/grosplan/LAP/LAP_13-grosplan.png",
+    "image_lieu": "https://www.invader-spotter.art/images/LAP/LAP_13-octobre2026.jpg",
+    "city": "LAP",
     "geo_source": "vision",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "geo_search_exhausted": false,
     "address": "Rovaniemi, Lapland, Finland",
-    "geo_hint": "cross-check: 2.0km du quartier Rovaniemi | quartier probable: Rovaniemi",
-    "preserved": true,
-    "preserved_date": "2026-11-15T13:47:36.945780"
+    "landing_date": "24/09/2026",
+    "status_date": "octobre 2026",
+    "status_source": "FlashInvaders"
   },
   {
     "id": "LAP_36",
-    "status": "OK",
-    "city": "LAP",
-    "points": 0,
-    "missing_from_github": true,
-    "added_date": "2026-11-15T13:39:14.244231",
-    "image_invader": "https://www.invader-spotter.art/grosplan/LAP/LAP_36-grosplan.png",
-    "image_lieu": "https://www.invader-spotter.art/images/LAP/LAP_36-novembre2026.jpg",
     "lat": 66.5444013,
     "lng": 25.8478997,
+    "points": 0,
+    "status": "OK",
+    "image_invader": "https://www.invader-spotter.art/grosplan/LAP/LAP_36-grosplan.png",
+    "image_lieu": "https://www.invader-spotter.art/images/LAP/LAP_36-novembre2026.jpg",
+    "city": "LAP",
     "geo_source": "vision",
     "geo_confidence": "medium",
-    "location_unknown": false,
-    "geo_search_exhausted": false,
     "address": "Santa Claus Village, 96930 Rovaniemi, Finland",
-    "preserved": true,
-    "preserved_date": "2026-11-15T13:47:36.945784"
+    "landing_date": "29/09/2026",
+    "status_date": "novembre 2026",
+    "status_source": "FlashInvaders"
   },
   {
     "id": "LAP_40",
-    "status": "OK",
-    "city": "LAP",
-    "points": 30,
-    "missing_from_github": true,
-    "added_date": "2026-11-15T13:39:14.244234",
-    "image_invader": "https://www.invader-spotter.art/grosplan/LAP/LAP_40-grosplan.png",
-    "image_lieu": "https://www.invader-spotter.art/images/LAP/LAP_40-novembre2026.jpg",
     "lat": 66.5444013,
     "lng": 25.8478997,
+    "points": 30,
+    "status": "OK",
+    "image_invader": "https://www.invader-spotter.art/grosplan/LAP/LAP_40-grosplan.png",
+    "image_lieu": "https://www.invader-spotter.art/images/LAP/LAP_40-novembre2026.jpg",
+    "city": "LAP",
     "geo_source": "vision",
     "geo_confidence": "medium",
-    "location_unknown": false,
-    "geo_search_exhausted": false,
     "address": "Santa Claus Village, 96930 Rovaniemi",
-    "geo_hint": "quartier probable: Rovaniemi (Village du Père Noël)",
-    "preserved": true,
-    "preserved_date": "2026-11-15T13:47:36.945787"
+    "landing_date": "30/09/2026",
+    "status_date": "novembre 2026",
+    "status_source": "FlashInvaders"
   },
   {
     "id": "LAP_41",
-    "status": "OK",
-    "city": "LAP",
-    "points": 40,
-    "missing_from_github": true,
-    "added_date": "2026-11-15T13:39:14.244237",
-    "image_invader": "https://www.invader-spotter.art/grosplan/LAP/LAP_41-grosplan.png",
-    "image_lieu": "https://www.invader-spotter.art/photos/LAP/LAP_41-septembre2026.jpg",
     "lat": 66.603594,
     "lng": 19.7795976,
+    "points": 40,
+    "status": "OK",
+    "image_invader": "https://www.invader-spotter.art/grosplan/LAP/LAP_41-grosplan.png",
+    "image_lieu": "https://www.invader-spotter.art/photos/LAP/LAP_41-septembre2026.jpg",
+    "city": "LAP",
     "geo_source": "vision_district",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "geo_search_exhausted": false,
     "address": "~Jokkmokk, Lapland",
-    "geo_hint": "Jokkmokk, Norrbotten, Sweden | quartier: Laponie suédoise (Norrbotten/Västerbotten) | Cabane en bois rouge (falu rödfärg), typique scandinave/suédoise, abri forestier",
-    "preserved": true,
-    "preserved_date": "2026-11-15T13:47:36.945790"
+    "landing_date": "30/09/2026",
+    "status_date": "novembre 2026",
+    "status_source": "FlashInvaders"
   }
 ]

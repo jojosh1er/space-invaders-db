@@ -2407,7 +2407,55 @@
       "new_value": "OK",
       "detected_at": "2026-11-15T13:39:14.953308",
       "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "BGK_03",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-11-22T14:15:26.015475",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "BGK_16",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-11-22T14:15:26.015481",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "BGK_21",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-11-22T14:15:26.015483",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "BGK_33",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-11-22T14:15:26.015484",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "BGK_45",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-11-22T14:15:26.015486",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "PRT_02",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "destroyed",
+      "detected_at": "2026-11-22T14:15:26.015488",
+      "source": "invader-spotter.art"
     }
   ],
-  "last_check": "2026-11-15T13:39:14.953309"
+  "last_check": "2026-11-22T14:15:26.015488"
 }
