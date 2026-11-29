@@ -1,25 +1,21 @@
 Invaders présents sur invader-spotter.art mais absents de GitHub
-Généré le 2026-11-15 13:39:14.949214
+Généré le 2026-11-29 15:15:10.132271
 ============================================================
 
-Total: 4 invaders sans géolocalisation
+Total: 3 invaders sans géolocalisation
 
 
-LAP (4 invaders)
+LAP (3 invaders)
 ----------------------------------------
-  • LAP_13
-    📅 Posé le: 24/09/2026
-    📆 Statut: octobre 2026 (FlashInvaders)
-    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_13-grosplan.png
-  • LAP_36
-    📅 Posé le: 29/09/2026
-    📆 Statut: novembre 2026 (FlashInvaders)
-    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_36-grosplan.png
-  • LAP_40
-    📅 Posé le: 30/09/2026
-    📆 Statut: novembre 2026 (FlashInvaders)
-    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_40-grosplan.png
-  • LAP_41
-    📅 Posé le: 30/09/2026
-    📆 Statut: novembre 2026 (FlashInvaders)
-    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_41-grosplan.png
+  • LAP_18
+    📅 Posé le: 25/09/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_18-grosplan.png
+  • LAP_60
+    📅 Posé le: 04/10/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_60-grosplan.png
+  • LAP_69
+    📅 Posé le: 06/10/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_69-grosplan.png

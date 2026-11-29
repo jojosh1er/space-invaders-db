@@ -2455,7 +2455,71 @@
       "new_value": "destroyed",
       "detected_at": "2026-11-22T14:15:26.015488",
       "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "AVI_05",
+      "field": "status",
+      "old_value": "a little damaged",
+      "new_value": "damaged",
+      "detected_at": "2026-11-29T15:15:10.137696",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "CAPF_01",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "a little damaged",
+      "detected_at": "2026-11-29T15:15:10.137702",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "CAPF_07",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "a little damaged",
+      "detected_at": "2026-11-29T15:15:10.137704",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "KAT_07",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-11-29T15:15:10.137706",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "KAT_18",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-11-29T15:15:10.137707",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "MLB_17",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "destroyed",
+      "detected_at": "2026-11-29T15:15:10.137709",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "PRT_12",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "destroyed",
+      "detected_at": "2026-11-29T15:15:10.137710",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "PRT_19",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "destroyed",
+      "detected_at": "2026-11-29T15:15:10.137711",
+      "source": "invader-spotter.art"
     }
   ],
-  "last_check": "2026-11-22T14:15:26.015488"
+  "last_check": "2026-11-29T15:15:10.137713"
 }
