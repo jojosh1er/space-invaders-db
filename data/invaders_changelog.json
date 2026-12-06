@@ -2519,7 +2519,71 @@
       "new_value": "destroyed",
       "detected_at": "2026-11-29T15:15:10.137711",
       "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "MARS_33",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "damaged",
+      "detected_at": "2026-12-06T15:26:13.860121",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "MUN_04",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "damaged",
+      "detected_at": "2026-12-06T15:26:13.860126",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "PA_339",
+      "field": "status",
+      "old_value": "a little damaged",
+      "new_value": "OK",
+      "detected_at": "2026-12-06T15:26:13.860128",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "VRN_06",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-12-06T15:26:13.860129",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "VRN_07",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-12-06T15:26:13.860130",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "VRN_08",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-12-06T15:26:13.860131",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "VRN_10",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-12-06T15:26:13.860132",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "VRN_12",
+      "field": "status",
+      "old_value": "destroyed",
+      "new_value": "OK",
+      "detected_at": "2026-12-06T15:26:13.860133",
+      "source": "invader-spotter.art"
     }
   ],
-  "last_check": "2026-11-29T15:15:10.137713"
+  "last_check": "2026-12-06T15:26:13.860134"
 }
