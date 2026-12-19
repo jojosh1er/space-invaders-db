@@ -160,6 +160,7 @@ CITY_NAMES = {
     'BRL': 'Berlin', 'AMS': 'Amsterdam', 'VEN': 'Venice', 'FLR': 'Florence',
     'STK': 'Stockholm', 'HALM': 'Halmstad', 'VSB': 'Visby',
     'LAP': 'Lapland',
+    'BDA': 'Bermuda',
 }
 
 # Centres des villes (fallback si aucune géolocalisation trouvée)
@@ -248,6 +249,9 @@ CITY_CENTERS = {
     'HALM': {'lat': 56.6745, 'lng': 12.8578, 'name': 'Halmstad'},
     'VSB': {'lat': 57.6349, 'lng': 18.2948, 'name': 'Visby'},
     'STK': {'lat': 59.3293, 'lng': 18.0686, 'name': 'Stockholm'},
+    # Bermudes -- centre Hamilton (GeoNames 3573197). Ile ~25 km de long, extremites
+    # a ~12 km du centre : le rayon par defaut de 25 km suffit.
+    'BDA': {'lat': 32.2949, 'lng': -64.7830, 'name': 'Bermuda'},
     # Laponie — PROVISOIRE, a resserrer quand les 35+ mosaiques seront localisees.
     # L'invasion est a cheval sur au moins deux pays : LAP_02 pointe Rovaniemi
     # (FI), LAP_17 le Hornavan Hotell a Arjeplog (SE), 426 km plus a l'ouest.
@@ -707,6 +711,8 @@ CITY_COUNTRIES = {
     # Other Europe
     'LJU': 'si', 'PRG': 'cz', 'WAR': 'pl', 'IST': 'tr',
     'RVK': 'is', 'HALM': 'se', 'VSB': 'se', 'STK': 'se', 'GRU': 'hr',
+    # Bermudes : territoire britannique d'outre-mer, code ISO propre 'bm'.
+    'BDA': 'bm',
     # Laponie : AUCUN filtre pays, decision explicite et non un oubli. La
     # region s'etend sur la Finlande, la Suede et la Norvege, et les deux
     # premieres sont deja confirmees dans le lot. Un filtre monopays bloquerait

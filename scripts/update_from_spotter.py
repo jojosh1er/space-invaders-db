@@ -234,6 +234,9 @@ CITY_CENTERS = {
     'VRN': {'lat': 45.4384, 'lng': 10.9916, 'name': 'Verona'},
     # Suède
     'STK': {'lat': 59.3293, 'lng': 18.0686, 'name': 'Stockholm'},
+    # Bermudes -- centre Hamilton (GeoNames 3573197). Ile ~25 km de long, extremites
+    # a ~12 km du centre : le rayon par defaut de 25 km suffit.
+    'BDA': {'lat': 32.2949, 'lng': -64.7830, 'name': 'Bermuda'},
     # Laponie — PROVISOIRE, a resserrer quand les 35+ mosaiques seront localisees.
     # L'invasion est a cheval sur au moins deux pays : LAP_02 pointe Rovaniemi
     # (FI), LAP_17 le Hornavan Hotell a Arjeplog (SE), 426 km plus a l'ouest.
@@ -268,6 +271,7 @@ CITY_CODES = {
     "MRAK": "MRAK", "RBA": "RBA", "CCU": "CCU", "KAT": "KAT",
     "AMS": "AMS", "NOO": "NOO", "RTD": "RTD", "FAO": "FAO", "LJU": "LJU",
     "HALM": "HALM", "VSB": "VSB", "STK": "STK",
+    "BDA": "BDA",
     "ANZR": "ANZR", "BSL": "BSL", "BRN": "BRN", "GNV": "GNV", "LSN": "LSN",
     "GRTI": "GRTI", "BGK": "BGK", "DJBA": "DJBA", "IST": "IST",
 }
@@ -296,6 +300,8 @@ CITY_NAMES = {
     # Suède
     "STK": "Stockholm", "HALM": "Halmstad", "VSB": "Visby",
     "LAP": "Lapland",
+    # Bermudes
+    "BDA": "Bermuda",
 }
 
 
@@ -793,6 +799,9 @@ def geocode_manual_addresses(manual_addresses, verbose=False):
         'HALM': {'lat': 56.6745, 'lng': 12.8578, 'name': 'Halmstad'},
         'VSB': {'lat': 57.6349, 'lng': 18.2948, 'name': 'Visby'},
         'STK': {'lat': 59.3293, 'lng': 18.0686, 'name': 'Stockholm'},
+        # Bermudes -- centre Hamilton (GeoNames 3573197). Ile ~25 km de long, extremites
+        # a ~12 km du centre : le rayon par defaut de 25 km suffit.
+        'BDA': {'lat': 32.2949, 'lng': -64.7830, 'name': 'Bermuda'},
     # Laponie — PROVISOIRE, a resserrer quand les 35+ mosaiques seront localisees.
     # L'invasion est a cheval sur au moins deux pays : LAP_02 pointe Rovaniemi
     # (FI), LAP_17 le Hornavan Hotell a Arjeplog (SE), 426 km plus a l'ouest.
@@ -1978,86 +1987,99 @@ def extract_statuses_from_html(html_content, city_code):
     return statuses
 
 
+# Appel de navigation des liens de villes.php : javascript:envoi("BDA").
+# Tolere guillemets simples ou doubles et espaces autour du code.
+_ENVOI_RE = re.compile(r"""envoi\(\s*['"]([A-Za-z0-9_]+)['"]\s*\)""", re.IGNORECASE)
+_ENVOI_LINK_RE = re.compile(
+    r"""envoi\(\s*['"]([A-Za-z0-9_]+)['"]\s*\)[^>]*>([^<]*)</a>""", re.IGNORECASE)
+
+
+def parse_cities_html(html_content):
+    """
+    Extrait {code: nom} du HTML de villes.php. Fonction pure, testable hors ligne.
+
+    POURQUOI html.unescape : page.content() rend le DOM SERIALISE. Le site ecrit
+    href="javascript:envoi("BDA")" ; a la serialisation, les guillemets internes
+    deviennent &quot; et le texte lu est envoi(&quot;BDA&quot;). Les anciennes
+    regex attendaient un vrai guillemet apres la parenthese : elles ne trouvaient
+    AUCUNE ville, et --discover-new ne decouvrait rien sans le dire (constate le
+    2026-12-19 sur les Bermudes, BDA).
+    """
+    import html as _html
+    text = _html.unescape(html_content or "")
+    found = {}
+    # D'abord les liens avec texte (nom de ville), puis les codes seuls.
+    for code, name in _ENVOI_LINK_RE.findall(text):
+        name = " ".join(name.split())
+        if name:
+            found.setdefault(code.upper(), name)
+    for code in _ENVOI_RE.findall(text):
+        found.setdefault(code.upper(), code.upper())
+    return found
+
+
 async def discover_cities_from_spotter(page, verbose=False):
     """
     Découvre toutes les villes disponibles sur invader-spotter.art
     Retourne un dict {city_code: city_name}
+
+    Deux lectures fusionnees :
+    1. DOM : get_attribute() rend la valeur DECODEE de l'attribut, independante
+       de la serialisation -- meme methode que scrape_city_playwright, qui
+       fonctionne depuis toujours.
+    2. HTML serialise via parse_cities_html (html.unescape puis regex), en filet.
     """
     discovered = {}
-    
+
     try:
         print("🔍 Découverte des villes sur invader-spotter.art...")
         await page.goto(f"{INVADER_SPOTTER_BASE}/villes.php", wait_until='networkidle', timeout=30000)
         await page.wait_for_timeout(2000)
-        
-        # Récupérer le HTML
+
+        # 1. Lecture DOM
+        links = await page.query_selector_all('a[href*="envoi"], a[onclick*="envoi"]')
+        for link in links:
+            attr = (await link.get_attribute('href')) or (await link.get_attribute('onclick')) or ''
+            m = _ENVOI_RE.search(attr)
+            if not m:
+                continue
+            code = m.group(1).upper()
+            try:
+                name = " ".join((await link.inner_text()).split())
+            except Exception:
+                name = ''
+            # Un drapeau (lien image) n'a pas de texte : ne pas ecraser un nom deja lu.
+            if name and (code not in discovered or discovered[code] == code):
+                discovered[code] = name
+            else:
+                discovered.setdefault(code, code)
+        n_dom = len(discovered)
+
+        # 2. Filet : HTML serialise
         html_content = await page.content()
-        
+        for code, name in parse_cities_html(html_content).items():
+            if code not in discovered or (discovered[code] == code and name != code):
+                discovered[code] = name
+
         if verbose:
             print(f"   HTML récupéré: {len(html_content)} caractères")
-        
-        # Pattern 1: javascript:envoi('CITY_CODE') - case insensitive
-        city_pattern = r'javascript:envoi\([\'"]([A-Za-z0-9_]+)[\'"]\)'
-        matches = re.findall(city_pattern, html_content, re.IGNORECASE)
-        
-        # Pattern 2: Liens avec noms - format <a href="javascript:envoi('PA')">Paris</a>
-        link_pattern = r'href=["\']javascript:envoi\([\'"]([A-Za-z0-9_]+)[\'"]\)["\'][^>]*>([^<]+)</a>'
-        link_matches = re.findall(link_pattern, html_content, re.IGNORECASE)
-        
-        # Pattern 3: Avec onclick - onclick="envoi('PA')"
-        onclick_pattern = r'onclick=["\']envoi\([\'"]([A-Za-z0-9_]+)[\'"]\)["\'][^>]*>([^<]*)</a>'
-        onclick_matches = re.findall(onclick_pattern, html_content, re.IGNORECASE)
-        
-        # Pattern 4: data attributes - data-city="PA" ou data-code="PA"
-        data_pattern = r'data-(?:city|code)=["\']([A-Za-z0-9_]+)["\'][^>]*>([^<]*)<'
-        data_matches = re.findall(data_pattern, html_content, re.IGNORECASE)
-        
-        # Pattern 5: Format liste option - <option value="PA">Paris</option>
-        option_pattern = r'<option[^>]*value=["\']([A-Za-z0-9_]+)["\'][^>]*>([^<]+)</option>'
-        option_matches = re.findall(option_pattern, html_content, re.IGNORECASE)
-        
-        # Pattern 6: Chercher les codes dans les URLs
-        url_pattern = r'/([A-Z]{2,4})[-_]?\d+|ville[=/]([A-Z]{2,4})'
-        url_matches = re.findall(url_pattern, html_content)
-        
-        # Combiner tous les résultats avec noms
-        for code, name in link_matches + onclick_matches + data_matches + option_matches:
-            code_upper = code.upper()
-            if name.strip():
-                discovered[code_upper] = name.strip()
-        
-        # Ajouter les codes sans nom
-        for code in matches:
-            code_upper = code.upper()
-            if code_upper not in discovered:
-                discovered[code_upper] = code_upper
-        
-        # Ajouter depuis les URLs
-        for match in url_matches:
-            for code in match:
-                if code:
-                    code_upper = code.upper()
-                    if code_upper not in discovered and len(code_upper) >= 2:
-                        discovered[code_upper] = code_upper
-        
-        if verbose:
-            print(f"   {len(discovered)} villes découvertes")
-            # Afficher les nouvelles villes pas dans CITY_CODES
+            print(f"   {len(discovered)} villes découvertes ({n_dom} via le DOM)")
             known = set(CITY_CODES.keys())
             new_cities = {k: v for k, v in discovered.items() if k not in known}
             if new_cities:
                 print(f"   🆕 Nouvelles villes: {list(new_cities.keys())[:10]}...")
-        
-        # Debug: si aucune ville trouvée, afficher un extrait du HTML
-        if not discovered and verbose:
-            print("   ⚠️ Aucune ville trouvée! Extrait HTML:")
+
+        # Toujours visible, meme sans --verbose : une decouverte vide est une panne.
+        if not discovered:
+            print("   ⚠️ Découverte : AUCUNE ville trouvée sur villes.php -- "
+                  "structure du site modifiée ? Extrait HTML :")
             print(html_content[:1000])
-            
+
     except Exception as e:
         print(f"⚠️ Erreur découverte villes: {e}")
         import traceback
         traceback.print_exc()
-    
+
     return discovered
 
 
@@ -2079,7 +2101,16 @@ async def scrape_all_cities(github_db, cities_filter=None, headless=True, verbos
         # Découvrir les nouvelles villes si demandé
         if discover_new:
             spotter_cities = await discover_cities_from_spotter(page, verbose)
-            
+
+            # Garde-fou : le site liste au moins les villes deja en base. Une
+            # decouverte nettement plus courte signale un parsing casse, pas des
+            # villes disparues -- c'est ainsi que --discover-new est reste muet
+            # de son introduction jusqu'a l'invasion des Bermudes.
+            if len(spotter_cities) < 0.8 * len(github_cities):
+                print(f"   ⚠️ Découverte suspecte : {len(spotter_cities)} villes lues sur "
+                      f"villes.php pour {len(github_cities)} déjà en base. "
+                      f"Les nouvelles villes risquent d'être manquées.")
+
             # Trouver les villes qui ne sont ni dans GitHub ni dans CITY_CODES
             all_known = set(github_cities.keys()) | set(CITY_CODES.keys())
             new_cities = {c: n for c, n in spotter_cities.items() if c not in all_known}
@@ -4442,6 +4473,9 @@ async def main_async():
             'RAV': {'lat': 44.4184, 'lng': 12.2035, 'name': 'Ravenna'},
             # Suède
             'STK': {'lat': 59.3293, 'lng': 18.0686, 'name': 'Stockholm'},
+            # Bermudes -- centre Hamilton (GeoNames 3573197). Ile ~25 km de long, extremites
+            # a ~12 km du centre : le rayon par defaut de 25 km suffit.
+            'BDA': {'lat': 32.2949, 'lng': -64.7830, 'name': 'Bermuda'},
     # Laponie — PROVISOIRE, a resserrer quand les 35+ mosaiques seront localisees.
     # L'invasion est a cheval sur au moins deux pays : LAP_02 pointe Rovaniemi
     # (FI), LAP_17 le Hornavan Hotell a Arjeplog (SE), 426 km plus a l'ouest.
