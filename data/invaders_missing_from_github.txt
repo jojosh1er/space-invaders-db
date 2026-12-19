@@ -1,23 +1,212 @@
 Invaders présents sur invader-spotter.art mais absents de GitHub
-Généré le 2026-12-13 21:09:10.154248
+Généré le 2026-12-19 16:30:27.916203
 ============================================================
 
-Total: 4 invaders sans géolocalisation
+Total: 50 invaders sans géolocalisation
 
 
-LAP (4 invaders)
+BDA (47 invaders)
 ----------------------------------------
-  • LAP_15 [unknown]
-    📅 Posé le: 24/09/2026
-    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_15-grosplan.png
-  • LAP_32
-    📅 Posé le: 28/09/2026
-    📆 Statut: décembre 2026 (report)
-    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_32-grosplan.png
-  • LAP_61 [unknown]
-    📅 Posé le: 04/10/2026
-    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_61-grosplan.png
-  • LAP_88
-    📅 Posé le: 09/10/2026
-    📆 Statut: octobre 2026 (FlashInvaders)
-    📷 https://www.invader-spotter.art/grosplan/LAP/LAP_88-grosplan.png
+  • BDA_01
+    📅 Posé le: 03/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_01-grosplan.png
+  • BDA_02
+    📅 Posé le: 03/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_02-grosplan.png
+  • BDA_03
+    📅 Posé le: 03/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_03-grosplan.png
+  • BDA_04
+    📅 Posé le: 03/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_04-grosplan.png
+  • BDA_05
+    📅 Posé le: 03/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_05-grosplan.png
+  • BDA_06
+    📅 Posé le: 03/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_06-grosplan.png
+  • BDA_07
+    📅 Posé le: 03/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_07-grosplan.png
+  • BDA_08
+    📅 Posé le: 03/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_08-grosplan.png
+  • BDA_09
+    📅 Posé le: 04/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_09-grosplan.png
+  • BDA_10
+    📅 Posé le: 04/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_10-grosplan.png
+  • BDA_11
+    📅 Posé le: 04/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_11-grosplan.png
+  • BDA_12
+    📅 Posé le: 04/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_12-grosplan.png
+  • BDA_13
+    📅 Posé le: 04/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_13-grosplan.png
+  • BDA_14
+    📅 Posé le: 04/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_14-grosplan.png
+  • BDA_15
+    📅 Posé le: 05/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_15-grosplan.png
+  • BDA_16
+    📅 Posé le: 05/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_16-grosplan.png
+  • BDA_17
+    📅 Posé le: 05/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_17-grosplan.png
+  • BDA_18
+    📅 Posé le: 05/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_18-grosplan.png
+  • BDA_19
+    📅 Posé le: 05/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_19-grosplan.png
+  • BDA_20
+    📅 Posé le: 05/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_20-grosplan.png
+  • BDA_21
+    📅 Posé le: 05/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_21-grosplan.png
+  • BDA_22
+    📅 Posé le: 07/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_22-grosplan.png
+  • BDA_23
+    📅 Posé le: 07/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_23-grosplan.png
+  • BDA_24
+    📅 Posé le: 07/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_24-grosplan.png
+  • BDA_25
+    📅 Posé le: 07/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_25-grosplan.png
+  • BDA_26
+    📅 Posé le: 07/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_26-grosplan.png
+  • BDA_27
+    📅 Posé le: 07/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_27-grosplan.png
+  • BDA_28
+    📅 Posé le: 07/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_28-grosplan.png
+  • BDA_29
+    📅 Posé le: 07/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_29-grosplan.png
+  • BDA_30
+    📅 Posé le: 08/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_30-grosplan.png
+  • BDA_31
+    📅 Posé le: 08/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_31-grosplan.png
+  • BDA_32
+    📅 Posé le: 08/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_32-grosplan.png
+  • BDA_33
+    📅 Posé le: 08/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_33-grosplan.png
+  • BDA_34
+    📅 Posé le: 08/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_34-grosplan.png
+  • BDA_35
+    📅 Posé le: 08/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_35-grosplan.png
+  • BDA_36
+    📅 Posé le: 08/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_36-grosplan.png
+  • BDA_37
+    📅 Posé le: 08/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_37-grosplan.png
+  • BDA_38
+    📅 Posé le: 08/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_38-grosplan.png
+  • BDA_39
+    📅 Posé le: 10/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_39-grosplan.png
+  • BDA_40
+    📅 Posé le: 10/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_40-grosplan.png
+  • BDA_41
+    📅 Posé le: 10/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_41-grosplan.png
+  • BDA_42
+    📅 Posé le: 10/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_42-grosplan.png
+  • BDA_43
+    📅 Posé le: 11/11/2026
+    📆 Statut: décembre 2026 (Instagram)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_43-grosplan.png
+  • BDA_44
+    📅 Posé le: 12/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_44-grosplan.png
+  • BDA_45
+    📅 Posé le: 12/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_45-grosplan.png
+  • BDA_46
+    📅 Posé le: 14/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_46-grosplan.png
+  • BDA_47
+    📅 Posé le: 14/11/2026
+    📆 Statut: novembre 2026 (report)
+    📷 https://www.invader-spotter.art/grosplan/BDA/BDA_47-grosplan.png
+
+PA (3 invaders)
+----------------------------------------
+  • PA_1599
+    📅 Posé le: 17/12/2026
+    📆 Statut: décembre 2026
+    📷 https://www.invader-spotter.art/grosplan/PA/PA_1599-grosplan.png
+  • PA_1600
+    📅 Posé le: 17/12/2026
+    📆 Statut: décembre 2026
+    📷 https://www.invader-spotter.art/grosplan/PA/PA_1600-grosplan.png
+  • PA_1601
+    📅 Posé le: 17/12/2026
+    📆 Statut: décembre 2026
+    📷 https://www.invader-spotter.art/grosplan/PA/PA_1601-grosplan.png

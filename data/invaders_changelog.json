@@ -2607,7 +2607,39 @@
       "new_value": "damaged",
       "detected_at": "2026-12-13T21:09:10.158490",
       "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "AMI_04",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "a little damaged",
+      "detected_at": "2026-12-19T16:30:29.331257",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "MUN_10",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "hidden",
+      "detected_at": "2026-12-19T16:30:29.331275",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "PA_307",
+      "field": "status",
+      "old_value": "damaged",
+      "new_value": "destroyed",
+      "detected_at": "2026-12-19T16:30:29.331280",
+      "source": "invader-spotter.art"
+    },
+    {
+      "invader_id": "PA_803",
+      "field": "status",
+      "old_value": "OK",
+      "new_value": "hidden",
+      "detected_at": "2026-12-19T16:30:29.331285",
+      "source": "invader-spotter.art"
     }
   ],
-  "last_check": "2026-12-13T21:09:10.158491"
+  "last_check": "2026-12-19T16:30:29.331288"
 }
