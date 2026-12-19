@@ -5664,9 +5664,24 @@ def _has_usable_coords(inv):
     return not (abs(lat) < 0.001 and abs(lng) < 0.001)
 
 
-def merge_with_updated(geolocated_file, updated_file=None, backup=False, dry_run=False, verbose=False):
+def merge_with_updated(geolocated_file, updated_file=None, backup=False, dry_run=False, verbose=False,
+                       strict=False):
     """
     Fusionne les invaders géolocalisés avec invaders_master.json
+
+    strict=False (defaut, runs locaux) : un resultat de confiance SUPERIEURE OU
+    EGALE remplace la position existante. requeue_weak_geolocations.py compte
+    sur cette egalite pour faire remplacer un 'low' remis en file.
+
+    strict=True (CI, option --strict) : la CI n'a aucune information nouvelle
+    d'une semaine a l'autre et pas d'Instagram. Elle ne remplace donc une
+    position que par une confiance STRICTEMENT superieure, et le repli
+    centre-ville n'ecrase jamais une position reelle. Sinon la position est
+    gardee et l'entree (si elle etait en file ou au centre-ville) est marquee
+    geo_search_exhausted : la CI abandonne, la reprise se fait en local
+    (instagram_context_enricher --batch-missing, puis --from-master
+    --retry-failed). Origine : 19/12/2026, un retry CI pouvait remplacer une
+    position BDA remise en file par le centre de Hamilton, a confiance egale.
     """
     if updated_file is None:
         updated_file = _p(MASTER_FILE)
@@ -5704,7 +5719,9 @@ def merge_with_updated(geolocated_file, updated_file=None, backup=False, dry_run
     # Fusionner
     added = 0
     updated = 0
+    exhausted_marked = 0
     confidence_order = {'high': 3, 'medium': 2, 'low': 1, 'very_low': 0}
+    FALLBACK_SOURCES = ('city_center', 'unknown')
     
     for geo_inv in geolocated:
         geo_id = geo_inv.get('id', '').upper().replace('-', '_')
@@ -5725,12 +5742,26 @@ def merge_with_updated(geolocated_file, updated_file=None, backup=False, dry_run
             old_usable = _has_usable_coords(old_inv)
             new_usable = _has_usable_coords(geo_inv)
 
+            new_rank = confidence_order.get(new_conf, 0)
+            old_rank = confidence_order.get(old_conf, 0)
+            old_is_fallback = old_inv.get('geo_source') in FALLBACK_SOURCES + (None, '')
+            new_is_fallback = geo_inv.get('geo_source') in FALLBACK_SOURCES
+
             if not new_usable:
                 accept, why = False, 'nouvelle position vide'
             elif not old_usable:
                 accept, why = True, 'ancienne position absente/0,0'
+            elif strict:
+                if new_is_fallback and not old_is_fallback:
+                    accept, why = False, 'strict: repli centre-ville sur position réelle'
+                elif new_rank > old_rank:
+                    accept, why = True, 'strict: confiance supérieure'
+                elif old_is_fallback and not new_is_fallback and new_rank >= old_rank:
+                    accept, why = True, 'strict: position réelle remplace le centre-ville'
+                else:
+                    accept, why = False, 'strict: confiance non supérieure'
             else:
-                accept = confidence_order.get(new_conf, 0) >= confidence_order.get(old_conf, 0)
+                accept = new_rank >= old_rank
                 why = 'confiance'
 
             if accept:
@@ -5751,8 +5782,17 @@ def merge_with_updated(geolocated_file, updated_file=None, backup=False, dry_run
                 updated += 1
                 if verbose:
                     print(f"   🔄 {geo_id}: {old_conf} → {new_conf} ({why})")
-            elif verbose:
-                print(f"   ⏭️  {geo_id}: conservé ({why}, {old_conf} ≥ {new_conf})")
+            else:
+                # En strict, une entree en file ou au centre-ville que la CI n'a
+                # pas su ameliorer sort du vivier CI ; location_unknown reste tel
+                # quel pour que l'enrichisseur Instagram la reprenne en local.
+                if strict and (old_inv.get('location_unknown') is True or old_is_fallback) \
+                        and not old_inv.get('geo_search_exhausted'):
+                    updated_db[idx]['geo_search_exhausted'] = True
+                    updated_db[idx]['geo_search_date'] = datetime.now().isoformat()
+                    exhausted_marked += 1
+                if verbose:
+                    print(f"   ⏭️  {geo_id}: conservé ({why}, {old_conf} vs {new_conf})")
         else:
             # Ajouter
             geo_inv['preserved'] = True
@@ -5779,6 +5819,8 @@ def merge_with_updated(geolocated_file, updated_file=None, backup=False, dry_run
     
     print(f"   ➕ {added} invaders ajoutés")
     print(f"   🔄 {updated} invaders mis à jour")
+    if strict:
+        print(f"   🏷️ {exhausted_marked} marqués geo_search_exhausted (à reprendre en local)")
     print(f"   📊 Total: {len(updated_db)} invaders")
 
 
@@ -5793,6 +5835,9 @@ def main():
     parser.add_argument('--from-missing', dest='missing_file', help='Fichier invaders_missing_from_github.json (défaut: data/)')
     parser.add_argument('--from-master', action='store_true', help='Géolocaliser les invaders du master sans coordonnées ou au centre-ville')
     parser.add_argument('--merge', dest='merge_file', help='Fusionner ce fichier avec invaders_master.json')
+    parser.add_argument('--strict', action='store_true',
+                        help='Avec --merge : ne remplace que par une confiance strictement supérieure, '
+                             'jamais par le repli centre-ville ; marque les échecs geo_search_exhausted (CI)')
     parser.add_argument('--city', '-c', help='Filtrer par code ville (ex: AMI)')
     parser.add_argument('--limit', '-l', type=int, help='Nombre max d\'invaders')
     parser.add_argument('--verbose', '-v', action='store_true', help='Mode verbeux')
@@ -5850,7 +5895,8 @@ def main():
             geolocated_file=args.merge_file,
             backup=args.backup,
             dry_run=args.dry_run,
-            verbose=args.verbose
+            verbose=args.verbose,
+            strict=args.strict,
         )
         return
     
