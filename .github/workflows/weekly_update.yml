@@ -78,15 +78,22 @@ jobs:
       - name: 🆕 Détecter les nouveaux invaders
         id: detect_new
         run: |
-          # Compter les invaders ajoutés (geo_source=city_center ou location_unknown=true)
+          # Compter les invaders encore poses au centre de leur ville, quelle que
+          # soit leur origine. L'ancienne condition exigeait aussi
+          # missing_from_github : ce drapeau disparait des qu'un invader est
+          # pousse depuis un run local, et le scraping suivant le retire AVANT
+          # cette etape. Un invader ajoute en local sans etre geolocalise
+          # restait alors bloque au centre-ville pour toujours (PA_1599 a
+          # PA_1601, run #76 du 19/12/2026).
+          # SPACE est exclu : ces mosaiques sont en orbite, rien a geolocaliser.
           NEW_COUNT=$(python3 -c "
           import json
-          with open('data/invaders_master.json') as f:
+          with open('data/invaders_master.json', encoding='utf-8-sig') as f:
               db = json.load(f)
-          new_invaders = [inv for inv in db 
-                         if inv.get('missing_from_github') 
-                         and inv.get('geo_source') == 'city_center'
-                         and not inv.get('geo_search_exhausted')]
+          new_invaders = [inv for inv in db
+                         if inv.get('geo_source') == 'city_center'
+                         and not inv.get('geo_search_exhausted')
+                         and str(inv.get('city', '')).upper() != 'SPACE']
           print(len(new_invaders))
           ")
           echo "new_count=$NEW_COUNT" >> $GITHUB_OUTPUT
