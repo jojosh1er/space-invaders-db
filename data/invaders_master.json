@@ -68852,7 +68852,11 @@
     "status_source": "report",
     "geo_source": "city_center",
     "geo_confidence": "low",
-    "location_unknown": true
+    "location_unknown": true,
+    "geo_search_exhausted": true,
+    "geo_search_date": "2026-12-20T11:53:30.333782",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093656"
   },
   {
     "id": "LAP_60",
@@ -68897,7 +68901,11 @@
     "landing_date": "24/09/2026",
     "geo_source": "city_center",
     "geo_confidence": "low",
-    "location_unknown": true
+    "location_unknown": true,
+    "geo_search_exhausted": true,
+    "geo_search_date": "2026-12-20T11:53:31.334020",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093671"
   },
   {
     "id": "LAP_32",
@@ -68926,7 +68934,11 @@
     "landing_date": "04/10/2026",
     "geo_source": "city_center",
     "geo_confidence": "low",
-    "location_unknown": true
+    "location_unknown": true,
+    "geo_search_exhausted": true,
+    "geo_search_date": "2026-12-20T11:53:32.334248",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093677"
   },
   {
     "id": "LAP_88",
@@ -68953,12 +68965,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_01-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_01-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Bonefish Bar & Grill, Royal Naval Dockyard, Sandys, Bermuda",
     "landing_date": "03/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Bonefish Bar & Grill, Royal Naval Dockyard, Sandys, Bermuda"
   },
   {
     "id": "BDA_02",
@@ -68969,12 +68981,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_02-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_02-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Royal Naval Dockyard, Sandys, Bermuda",
     "landing_date": "03/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Royal Naval Dockyard, Sandys, Bermuda"
   },
   {
     "id": "BDA_03",
@@ -68985,13 +68997,16 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_03-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_03-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "ocr",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "rte Fee ae bas eee, Bermuda",
     "landing_date": "03/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "ocr",
+    "geo_confidence": "medium",
+    "location_unknown": false,
+    "address": "eer ee ies Soe ees ter, Bermuda",
+    "geo_search_exhausted": false,
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093682"
   },
   {
     "id": "BDA_04",
@@ -69002,12 +69017,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_04-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_04-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Somerset Bridge, Sandys Parish, Bermuda",
     "landing_date": "03/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Somerset Bridge, Sandys Parish, Bermuda"
   },
   {
     "id": "BDA_05",
@@ -69018,12 +69033,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_05-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_05-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Somerset Bridge, Sandys Parish, Bermuda",
     "landing_date": "03/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Somerset Bridge, Sandys Parish, Bermuda"
   },
   {
     "id": "BDA_06",
@@ -69034,46 +69049,53 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_06-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_06-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Rockaway Ferry Terminal, Southampton, Bermuda",
     "landing_date": "03/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Rockaway Ferry Terminal, Southampton, Bermuda"
   },
   {
     "id": "BDA_07",
-    "lat": 32.3022282,
-    "lng": -64.7741121,
+    "lat": 32.2558222,
+    "lng": -64.8377466,
     "points": 30,
     "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_07-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_07-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision_district",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "~Southampton Parish, Bermuda",
     "landing_date": "03/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "location_unknown": false,
+    "address": "Middle Road, Southampton, Bermuda",
+    "geo_search_exhausted": false,
+    "geo_hint": "cross-check: 7.9km du quartier Southampton Parish | quartier probable: Southampton Parish",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093686"
   },
   {
     "id": "BDA_08",
-    "lat": 32.3022282,
-    "lng": -64.7741121,
+    "lat": 32.3040273,
+    "lng": -64.7563086,
     "points": 30,
     "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_08-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_08-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision_district",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "~Hamilton Parish, Bermuda",
     "landing_date": "03/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "ocr",
+    "geo_confidence": "medium",
+    "location_unknown": false,
+    "address": "eI aaa ana AUT ANB ver, Bermuda",
+    "geo_search_exhausted": false,
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093689"
   },
   {
     "id": "BDA_09",
@@ -69084,29 +69106,33 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_09-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_09-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Horseshoe Bay Road, Southampton, Bermuda",
     "landing_date": "04/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Horseshoe Bay Road, Southampton, Bermuda"
   },
   {
     "id": "BDA_10",
-    "lat": 32.3022282,
-    "lng": -64.7741121,
+    "lat": 32.2942679,
+    "lng": -64.7853167,
     "points": 50,
     "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_10-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/images/BDA/BDA_10-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "Hamilton Parish, Bermuda",
     "landing_date": "04/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "location_unknown": false,
+    "address": "Hamilton, Bermuda",
+    "geo_search_exhausted": false,
+    "geo_hint": "cross-check: 1.4km du quartier Hamilton Parish | quartier probable: Hamilton Parish",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093692"
   },
   {
     "id": "BDA_11",
@@ -69117,13 +69143,17 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_11-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_11-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "St. George's, Bermuda",
     "landing_date": "04/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "location_unknown": false,
+    "address": "St. George's, Bermuda",
+    "geo_search_exhausted": false,
+    "geo_hint": "cross-check: 10.5km du quartier St. George's Parish | quartier probable: St. George's Parish",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093696"
   },
   {
     "id": "BDA_12",
@@ -69134,12 +69164,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_12-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_12-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Warwick Long Bay Beach, Warwick, Bermuda",
     "landing_date": "04/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Warwick Long Bay Beach, Warwick, Bermuda"
   },
   {
     "id": "BDA_13",
@@ -69150,12 +69180,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_13-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_13-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "ocr",
-    "geo_confidence": "medium",
-    "address": "Darrell's Wharf, Bermuda",
     "landing_date": "04/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "ocr",
+    "geo_confidence": "medium",
+    "address": "Darrell's Wharf, Bermuda"
   },
   {
     "id": "BDA_14",
@@ -69166,12 +69196,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_14-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_14-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Harrington Sound Road, Hamilton Parish, Bermuda",
     "landing_date": "04/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Harrington Sound Road, Hamilton Parish, Bermuda"
   },
   {
     "id": "BDA_15",
@@ -69182,12 +69212,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_15-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_15-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "ocr",
-    "geo_confidence": "medium",
-    "address": "GIFT SHOP, Bermuda",
     "landing_date": "05/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "ocr",
+    "geo_confidence": "medium",
+    "address": "GIFT SHOP, Bermuda"
   },
   {
     "id": "BDA_16",
@@ -69198,12 +69228,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_16-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_16-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "19 Reid Street, Hamilton, Bermuda",
     "landing_date": "05/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "19 Reid Street, Hamilton, Bermuda"
   },
   {
     "id": "BDA_17",
@@ -69214,12 +69244,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_17-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_17-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Blue Hole Park, Hamilton Parish, Bermuda",
     "landing_date": "05/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Blue Hole Park, Hamilton Parish, Bermuda"
   },
   {
     "id": "BDA_18",
@@ -69230,12 +69260,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_18-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_18-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Somerset Bridge, Sandys Parish, Bermuda",
     "landing_date": "05/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Somerset Bridge, Sandys Parish, Bermuda"
   },
   {
     "id": "BDA_19",
@@ -69246,12 +69276,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_19-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_19-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Shelly Bay, Bermuda",
     "landing_date": "05/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Shelly Bay, Bermuda"
   },
   {
     "id": "BDA_20",
@@ -69262,12 +69292,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_20-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_20-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Hamilton Princess Hotel, 76 Pitts Bay Road, Pembroke, Hamilton",
     "landing_date": "05/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Hamilton Princess Hotel, 76 Pitts Bay Road, Pembroke, Hamilton"
   },
   {
     "id": "BDA_21",
@@ -69278,12 +69308,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_21-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_21-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Shelly Bay Beach, Hamilton Parish, Bermuda",
     "landing_date": "05/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Shelly Bay Beach, Hamilton Parish, Bermuda"
   },
   {
     "id": "BDA_22",
@@ -69294,30 +69324,38 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_22-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_22-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "Hamilton, Bermuda",
     "landing_date": "07/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "location_unknown": false,
+    "address": "Hamilton, Bermuda",
+    "geo_search_exhausted": false,
+    "geo_hint": "quartier probable: Hamilton Parish ou Pembroke, Bermuda",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093699"
   },
   {
     "id": "BDA_23",
-    "lat": 32.3722689,
-    "lng": -64.698502,
+    "lat": 32.3811856,
+    "lng": -64.6770208,
     "points": 40,
     "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_23-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_23-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "St. George's, Bermuda",
     "landing_date": "07/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "location_unknown": false,
+    "address": "King's Square, St. George's, Bermuda",
+    "geo_search_exhausted": false,
+    "geo_hint": "cross-check: 2.2km du quartier St. George's | quartier probable: St. George's",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093702"
   },
   {
     "id": "BDA_24",
@@ -69328,12 +69366,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_24-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_24-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Front Street, Hamilton HM 11, Bermuda",
     "landing_date": "07/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Front Street, Hamilton HM 11, Bermuda"
   },
   {
     "id": "BDA_25",
@@ -69344,13 +69382,17 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_25-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/images/BDA/BDA_25-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "Hamilton, Bermuda",
     "landing_date": "07/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "location_unknown": false,
+    "address": "Hamilton, Bermuda",
+    "geo_search_exhausted": false,
+    "geo_hint": "cross-check: 0.0km du quartier Hamilton | quartier probable: Hamilton",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093705"
   },
   {
     "id": "BDA_26",
@@ -69361,12 +69403,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_26-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_26-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Reid Street, Hamilton HM 11, Bermuda",
     "landing_date": "07/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Reid Street, Hamilton HM 11, Bermuda"
   },
   {
     "id": "BDA_27",
@@ -69377,12 +69419,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_27-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_27-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "19 Reid Street, Hamilton, Bermuda",
     "landing_date": "07/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "19 Reid Street, Hamilton, Bermuda"
   },
   {
     "id": "BDA_28",
@@ -69393,13 +69435,17 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_28-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_28-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision_district",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "~Smith's Parish, Bermuda",
     "landing_date": "07/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision_district",
+    "geo_confidence": "low",
+    "location_unknown": false,
+    "address": "~Smith's Parish, Bermuda",
+    "geo_search_exhausted": false,
+    "geo_hint": "Railway Trail bridge over North Shore Road, Smith's, Bermuda | quartier: Smith's Parish | Pont piétonnier métallique type Bailey bridge enjambant une route, piliers en bé | repère: Bailey Bridge (Railway Trail pedestrian bridge)",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093708"
   },
   {
     "id": "BDA_29",
@@ -69410,12 +69456,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_29-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_29-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Newstead Belmont Hills, Harbour Road, Paget, Bermuda",
     "landing_date": "07/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Newstead Belmont Hills, Harbour Road, Paget, Bermuda"
   },
   {
     "id": "BDA_30",
@@ -69426,12 +69472,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_30-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_30-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Coot Pond Road, St. George's, Bermuda",
     "landing_date": "08/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Coot Pond Road, St. George's, Bermuda"
   },
   {
     "id": "BDA_31",
@@ -69442,12 +69488,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_31-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_31-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Wahoo's Bistro & Patio, Water Street, St. George's, Bermuda",
     "landing_date": "08/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Wahoo's Bistro & Patio, Water Street, St. George's, Bermuda"
   },
   {
     "id": "BDA_32",
@@ -69458,12 +69504,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_32-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_32-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Ordnance Island, St. George's, Bermuda",
     "landing_date": "08/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Ordnance Island, St. George's, Bermuda"
   },
   {
     "id": "BDA_33",
@@ -69474,12 +69520,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_33-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_33-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Bermuda Institute of Ocean Sciences",
     "landing_date": "08/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Bermuda Institute of Ocean Sciences"
   },
   {
     "id": "BDA_34",
@@ -69490,12 +69536,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_34-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_34-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Cooper's Island Nature Reserve, St. David's, Bermuda",
     "landing_date": "08/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Cooper's Island Nature Reserve, St. David's, Bermuda"
   },
   {
     "id": "BDA_35",
@@ -69506,12 +69552,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_35-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_35-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Harrington Sound Road, Hamilton Parish, Bermuda",
     "landing_date": "08/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Harrington Sound Road, Hamilton Parish, Bermuda"
   },
   {
     "id": "BDA_36",
@@ -69522,29 +69568,33 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_36-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_36-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Dellwood Middle School, Hamilton, Bermuda",
     "landing_date": "08/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Dellwood Middle School, Hamilton, Bermuda"
   },
   {
     "id": "BDA_37",
-    "lat": 32.2942679,
-    "lng": -64.7853167,
+    "lat": 32.2912063,
+    "lng": -64.7897569,
     "points": 50,
     "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_37-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_37-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "Hamilton, Bermuda",
     "landing_date": "08/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "location_unknown": false,
+    "address": "Pitts Bay Road, Pembroke, Hamilton, Bermuda",
+    "geo_search_exhausted": false,
+    "geo_hint": "cross-check: 1.9km du quartier Hamilton, Pembroke Parish | quartier probable: Hamilton, Pembroke Parish",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093711"
   },
   {
     "id": "BDA_38",
@@ -69555,12 +69605,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_38-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/images/BDA/BDA_38-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "L.F. Wade International Airport, St. George's, Bermuda",
     "landing_date": "08/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "L.F. Wade International Airport, St. George's, Bermuda"
   },
   {
     "id": "BDA_39",
@@ -69571,12 +69621,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_39-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_39-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Horseshoe Bay Beach, Southampton, Bermuda",
     "landing_date": "10/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Horseshoe Bay Beach, Southampton, Bermuda"
   },
   {
     "id": "BDA_40",
@@ -69587,12 +69637,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_40-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_40-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Tobacco Bay, St. George's, Bermuda",
     "landing_date": "10/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Tobacco Bay, St. George's, Bermuda"
   },
   {
     "id": "BDA_41",
@@ -69603,12 +69653,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_41-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_41-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "76 Pitts Bay Rd, Pembroke HM 08, Bermuda",
     "landing_date": "10/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "76 Pitts Bay Rd, Pembroke HM 08, Bermuda"
   },
   {
     "id": "BDA_42",
@@ -69619,29 +69669,33 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_42-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_42-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Cavello Bay, Sandys Parish, Bermuda",
     "landing_date": "10/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Cavello Bay, Sandys Parish, Bermuda"
   },
   {
     "id": "BDA_43",
-    "lat": 32.2942679,
-    "lng": -64.7853167,
+    "lat": 32.3276283,
+    "lng": -64.8339593,
     "points": 100,
     "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_43-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/images/BDA/BDA_43-decembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "Hamilton, Bermuda",
     "landing_date": "11/11/2026",
     "status_date": "décembre 2026",
-    "status_source": "Instagram"
+    "status_source": "Instagram",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "location_unknown": false,
+    "address": "Royal Naval Dockyard, Sandys, Bermuda",
+    "geo_search_exhausted": false,
+    "geo_hint": "cross-check: 6.1km du quartier Hamilton Harbour | quartier probable: Hamilton Harbour",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093714"
   },
   {
     "id": "BDA_44",
@@ -69652,12 +69706,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_44-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_44-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "North Shore Road, Pembroke, Bermuda",
     "landing_date": "12/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "North Shore Road, Pembroke, Bermuda"
   },
   {
     "id": "BDA_45",
@@ -69668,13 +69722,17 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_45-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_45-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision_district",
-    "geo_confidence": "low",
-    "location_unknown": true,
-    "address": "~Pembroke, Hamilton, Bermuda",
     "landing_date": "12/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision_district",
+    "geo_confidence": "low",
+    "location_unknown": false,
+    "address": "~Pembroke, Hamilton, Bermuda",
+    "geo_search_exhausted": false,
+    "geo_hint": "1609 Bar & Restaurant, 76 Pitts Bay Road, Pembroke HM 08 | quartier: Pembroke, Hamilton | Architecture moderne tropicale, façade blanche épurée, palmiers | enseigne: 1609 Bar & Restaurant | repère: 1609 Bar & Restaurant (Hamilton Princess Hotel)",
+    "preserved": true,
+    "preserved_date": "2026-12-20T12:06:14.093718"
   },
   {
     "id": "BDA_46",
@@ -69685,12 +69743,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_46-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_46-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Gibbs Hill Lighthouse, Southampton, Bermuda",
     "landing_date": "14/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Gibbs Hill Lighthouse, Southampton, Bermuda"
   },
   {
     "id": "BDA_47",
@@ -69701,12 +69759,12 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/BDA/BDA_47-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/BDA/BDA_47-novembre2026.jpg",
     "city": "BDA",
-    "geo_source": "vision",
-    "geo_confidence": "low",
-    "address": "Mangrove Bay, Sandys Parish, Bermuda",
     "landing_date": "14/11/2026",
     "status_date": "novembre 2026",
-    "status_source": "report"
+    "status_source": "report",
+    "geo_source": "vision",
+    "geo_confidence": "low",
+    "address": "Mangrove Bay, Sandys Parish, Bermuda"
   },
   {
     "id": "PA_1599",
@@ -69717,16 +69775,11 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/PA/PA_1599-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/PA/PA_1599-decembre2026.jpg",
     "city": "PA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "location_unknown": false,
     "landing_date": "17/12/2026",
     "status_date": "décembre 2026",
-    "geo_search_exhausted": false,
-    "address": "Avenue Duquesne, 75007 Paris × Avenue de Lowendal, 75007 Paris",
-    "geo_hint": "intersection: Avenue de Lowendal, 75007 Paris | intersection: Avenue de Ségur, 75007 Paris",
-    "preserved": true,
-    "preserved_date": "2026-12-19T18:09:23.345581"
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Avenue Duquesne, 75007 Paris × Avenue de Lowendal, 75007 Paris"
   },
   {
     "id": "PA_1600",
@@ -69737,16 +69790,11 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/PA/PA_1600-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/PA/PA_1600-decembre2026.jpg",
     "city": "PA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "location_unknown": false,
     "landing_date": "17/12/2026",
     "status_date": "décembre 2026",
-    "geo_search_exhausted": false,
-    "address": "Rue François Miron, 75004 Paris",
-    "geo_hint": "cross-check: 0.0km du quartier 4e arrondissement, Le Marais | quartier probable: 4e arrondissement, Le Marais",
-    "preserved": true,
-    "preserved_date": "2026-12-19T18:09:23.345598"
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Rue François Miron, 75004 Paris"
   },
   {
     "id": "PA_1601",
@@ -69757,15 +69805,10 @@
     "image_invader": "https://www.invader-spotter.art/grosplan/PA/PA_1601-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/PA/PA_1601-decembre2026.jpg",
     "city": "PA",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "location_unknown": false,
     "landing_date": "17/12/2026",
     "status_date": "décembre 2026",
-    "geo_search_exhausted": false,
-    "address": "Rue de Sévigné, 75004 Paris",
-    "geo_hint": "cross-check: 0.5km du quartier 4e arrondissement, Le Marais | quartier probable: 4e arrondissement, Le Marais",
-    "preserved": true,
-    "preserved_date": "2026-12-19T18:09:23.345604"
+    "geo_source": "vision",
+    "geo_confidence": "medium",
+    "address": "Rue de Sévigné, 75004 Paris"
   }
 ]
