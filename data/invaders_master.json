@@ -69090,12 +69090,13 @@
     "status_date": "novembre 2026",
     "status_source": "report",
     "geo_source": "ocr",
-    "geo_confidence": "medium",
-    "location_unknown": false,
+    "geo_confidence": "low",
+    "location_unknown": true,
     "address": "eI aaa ana AUT ANB ver, Bermuda",
     "geo_search_exhausted": false,
     "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093689"
+    "preserved_date": "2026-12-20T12:06:14.093689",
+    "geo_hint": "OCR illisible (\"eI aaa ana AUT ANB ver\") geocode au niveau pays : position non fiable"
   },
   {
     "id": "BDA_09",
