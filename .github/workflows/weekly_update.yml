@@ -121,9 +121,9 @@ jobs:
           # Fusionner les résultats dans le master
           # --from-master produit invaders_relocalized.json
           if [ -f "data/invaders_relocalized.json" ]; then
-            python scripts/geolocate_missing.py --merge data/invaders_relocalized.json
+            python scripts/geolocate_missing.py --merge data/invaders_relocalized.json --strict
           elif [ -f "data/invaders_geolocated.json" ]; then
-            python scripts/geolocate_missing.py --merge data/invaders_geolocated.json
+            python scripts/geolocate_missing.py --merge data/invaders_geolocated.json --strict
           fi
       
       - name: 📊 Afficher les stats
