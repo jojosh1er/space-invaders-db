@@ -69769,8 +69769,8 @@
   },
   {
     "id": "PA_1599",
-    "lat": 48.8526138,
-    "lng": 2.3074448,
+    "lat": 48.851582,
+    "lng": 2.310667,
     "points": 20,
     "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/PA/PA_1599-grosplan.png",
@@ -69778,14 +69778,19 @@
     "city": "PA",
     "landing_date": "17/12/2026",
     "status_date": "décembre 2026",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Avenue Duquesne, 75007 Paris × Avenue de Lowendal, 75007 Paris"
+    "geo_source": "manual",
+    "geo_confidence": "high",
+    "address": "Avenue Duquesne, 75007 Paris × Avenue de Lowendal, 75007 Paris",
+    "geo_locked": true,
+    "geo_lock_date": "2026-12-21T11:16:42.086975",
+    "geo_lock_reason": "manual_csv",
+    "location_unknown": false,
+    "geo_search_exhausted": false
   },
   {
     "id": "PA_1600",
-    "lat": 48.8559267,
-    "lng": 2.3553126,
+    "lat": 48.855746,
+    "lng": 2.357374,
     "points": 50,
     "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/PA/PA_1600-grosplan.png",
@@ -69793,14 +69798,19 @@
     "city": "PA",
     "landing_date": "17/12/2026",
     "status_date": "décembre 2026",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Rue François Miron, 75004 Paris"
+    "geo_source": "manual",
+    "geo_confidence": "high",
+    "address": "Rue François Miron, 75004 Paris",
+    "geo_locked": true,
+    "geo_lock_date": "2026-12-21T11:16:42.086991",
+    "geo_lock_reason": "manual_csv",
+    "location_unknown": false,
+    "geo_search_exhausted": false
   },
   {
     "id": "PA_1601",
-    "lat": 48.855076,
-    "lng": 2.3616609,
+    "lat": 48.855203,
+    "lng": 2.357982,
     "points": 40,
     "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/PA/PA_1601-grosplan.png",
@@ -69808,8 +69818,13 @@
     "city": "PA",
     "landing_date": "17/12/2026",
     "status_date": "décembre 2026",
-    "geo_source": "vision",
-    "geo_confidence": "medium",
-    "address": "Rue de Sévigné, 75004 Paris"
+    "geo_source": "manual",
+    "geo_confidence": "high",
+    "address": "Rue de Sévigné, 75004 Paris",
+    "geo_locked": true,
+    "geo_lock_date": "2026-12-21T11:16:42.086995",
+    "geo_lock_reason": "manual_csv",
+    "location_unknown": false,
+    "geo_search_exhausted": false
   }
 ]
