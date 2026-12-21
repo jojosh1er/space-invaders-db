@@ -69780,12 +69780,14 @@
     "status_date": "décembre 2026",
     "geo_source": "manual",
     "geo_confidence": "high",
-    "address": "Avenue Duquesne, 75007 Paris × Avenue de Lowendal, 75007 Paris",
+    "address": "37 Avenue Duquesne, 75007 Paris",
     "geo_locked": true,
-    "geo_lock_date": "2026-12-21T11:16:42.086975",
+    "geo_lock_date": "2026-12-21T11:33:17.611888",
     "geo_lock_reason": "manual_csv",
     "location_unknown": false,
-    "geo_search_exhausted": false
+    "geo_search_exhausted": false,
+    "address_previous": "Avenue Duquesne, 75007 Paris × Avenue de Lowendal, 75007 Paris",
+    "address_source": "manual"
   },
   {
     "id": "PA_1600",
@@ -69800,12 +69802,14 @@
     "status_date": "décembre 2026",
     "geo_source": "manual",
     "geo_confidence": "high",
-    "address": "Rue François Miron, 75004 Paris",
+    "address": "21 Rue François Miron, 75004 Paris",
     "geo_locked": true,
-    "geo_lock_date": "2026-12-21T11:16:42.086991",
+    "geo_lock_date": "2026-12-21T11:33:17.611905",
     "geo_lock_reason": "manual_csv",
     "location_unknown": false,
-    "geo_search_exhausted": false
+    "geo_search_exhausted": false,
+    "address_previous": "Rue François Miron, 75004 Paris",
+    "address_source": "manual"
   },
   {
     "id": "PA_1601",
@@ -69820,11 +69824,13 @@
     "status_date": "décembre 2026",
     "geo_source": "manual",
     "geo_confidence": "high",
-    "address": "Rue de Sévigné, 75004 Paris",
+    "address": "6 Rue de Jouy, 75004 Paris",
     "geo_locked": true,
-    "geo_lock_date": "2026-12-21T11:16:42.086995",
+    "geo_lock_date": "2026-12-21T11:33:17.611910",
     "geo_lock_reason": "manual_csv",
     "location_unknown": false,
-    "geo_search_exhausted": false
+    "geo_search_exhausted": false,
+    "address_previous": "Rue de Sévigné, 75004 Paris",
+    "address_source": "manual"
   }
 ]
