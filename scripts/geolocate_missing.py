@@ -1350,7 +1350,7 @@ class ImageOCRAnalyzer:
         
         return score
     
-    def geocode_address(self, address, city_code=None):
+    def geocode_address(self, address, city_code=None, min_place_rank=None):
         """
         Géocode une adresse via Nominatim (structuré puis free-form).
         Valide le résultat contre la ville attendue.
@@ -1359,6 +1359,11 @@ class ImageOCRAnalyzer:
         1. Requête structurée (street=, city=, country=) — plus précise
         2. Si échec: requête free-form (q=) avec ville en suffixe
         3. Validation des coordonnées contre la ville attendue
+
+        min_place_rank : si fourni, rejette les résultats Nominatim moins
+        precis (voir _is_precise_enough). Le chemin OCR passe 26 (niveau rue) ;
+        Vision n'en passe pas, car ses requetes de quartier sont volontairement
+        larges.
         """
         # Nominatim impose 1 req/s — sans ce sleep les réponses sont
         # silencieusement ignorées quand on enchaîne plusieurs appels.
@@ -1378,6 +1383,7 @@ class ImageOCRAnalyzer:
                 'hr': 'hr', 'ma': 'ma', 'tn': 'tn', 'il': 'il', 'ke': 'ke',
                 'np': 'np', 'bd': 'bd', 'kr': 'kr', 'bt': 'bt', 'sg': 'sg',
                 'in': 'in', 'br': 'br', 'mx': 'mx', 'bo': 'bo', 'au': 'au',
+                'bm': 'bm',
             }
             country_code = country_map.get(country)
         
@@ -1400,7 +1406,7 @@ class ImageOCRAnalyzer:
                 response = requests.get(base_url, params=params, headers=headers, timeout=10)
                 if response.status_code == 200:
                     results = response.json()
-                    geo = self._pick_best_nominatim_result(results, city_code)
+                    geo = self._pick_best_nominatim_result(results, city_code, min_place_rank)
                     if geo:
                         self.log(f"Geocode structuré: {geo['lat']:.5f}, {geo['lng']:.5f}")
                         return geo
@@ -1425,7 +1431,7 @@ class ImageOCRAnalyzer:
             response = requests.get(base_url, params=params, headers=headers, timeout=10)
             if response.status_code == 200:
                 results = response.json()
-                geo = self._pick_best_nominatim_result(results, city_code)
+                geo = self._pick_best_nominatim_result(results, city_code, min_place_rank)
                 if geo:
                     self.log(f"Geocode free-form: {geo['lat']:.5f}, {geo['lng']:.5f}")
                     return geo
@@ -1485,10 +1491,49 @@ class ImageOCRAnalyzer:
             'confidence': result['confidence'],
         }
 
-    def _pick_best_nominatim_result(self, results, city_code=None):
+    # Types Nominatim trop larges pour valoir une adresse (utilises quand la
+    # reponse ne porte pas de place_rank).
+    _COARSE_PLACE_TYPES = frozenset({
+        'country', 'state', 'region', 'province', 'county', 'district',
+        'municipality', 'city', 'town', 'village', 'hamlet', 'island',
+        'islet', 'archipelago', 'suburb', 'quarter', 'neighbourhood',
+        'borough', 'locality', 'administrative',
+    })
+
+    @classmethod
+    def _is_precise_enough(cls, r, min_place_rank):
+        """
+        Vrai si le resultat Nominatim r est au moins au niveau min_place_rank.
+        Echelle Nominatim : pays 4, region 8, ville 16, quartier 20,
+        rue 26, batiment/POI 30.
+
+        POURQUOI : sur une adresse OCR illisible, Nominatim ne trouve pas la
+        rue mais renvoie le lieu le plus large du texte (« Bermuda » = l'ile
+        entiere). Ce resultat etait accepte comme une adresse et note medium :
+        BDA_03 (« rte Fee ae bas eee ») et BDA_08 (« eI aaa ana AUT ANB ver »)
+        tombaient au meme point 32.304/-64.756 (constate le 21/12/2026).
+        """
+        if not min_place_rank:
+            return True
+        rank = r.get('place_rank')
+        if rank is not None:
+            try:
+                return int(rank) >= int(min_place_rank)
+            except (TypeError, ValueError):
+                pass
+        if r.get('class') == 'boundary':
+            return False
+        if r.get('class') == 'place' and r.get('type') not in ('house', 'building'):
+            return False
+        if r.get('addresstype') in cls._COARSE_PLACE_TYPES or r.get('type') in cls._COARSE_PLACE_TYPES:
+            return False
+        return True
+
+    def _pick_best_nominatim_result(self, results, city_code=None, min_place_rank=None):
         """
         Parmi les résultats Nominatim, choisit le meilleur.
         Priorise les résultats cohérents avec la ville attendue.
+        min_place_rank : voir _is_precise_enough (None = pas de filtre).
         """
         if not results:
             return None
@@ -1497,6 +1542,10 @@ class ImageOCRAnalyzer:
         best_distance = float('inf')
         
         for r in results:
+            if not self._is_precise_enough(r, min_place_rank):
+                self.log(f"Nominatim rejeté (trop large: {r.get('addresstype') or r.get('type')}, "
+                         f"rang {r.get('place_rank')}): {str(r.get('display_name', ''))[:60]}")
+                continue
             lat = float(r['lat'])
             lng = float(r['lon'])
             
@@ -1603,7 +1652,9 @@ class ImageOCRAnalyzer:
         # 4. Géocoder la première adresse trouvée
         for addr in addresses:
             self.log(f"Géocodage: {addr}")
-            geo = self.geocode_address(addr, city_code=city_code)
+            # Niveau rue exige : un texte OCR qui ne geocode qu'au niveau de la
+            # ville ou de l'ile n'est pas une adresse lue.
+            geo = self.geocode_address(addr, city_code=city_code, min_place_rank=26)
             if geo:
                 result['found'] = True
                 result['lat'] = geo['lat']
@@ -5311,7 +5362,10 @@ def process_missing_invaders(missing_file, output_file, searcher, city_filter=No
                     )
                     if addr_usable and searcher.ocr_analyzer:
                         print(f"   📸 Instagram Vision addr: {best_addr[:60]}…")
-                        geo = searcher.ocr_analyzer.geocode_address(best_addr, city_code=city_code)
+                        # Granularite STREET+ annoncee : le geocodage doit l'etre aussi, sinon
+                        # un centroide de ville heriterait d'une confiance HIGH/MEDIUM.
+                        geo = searcher.ocr_analyzer.geocode_address(best_addr, city_code=city_code,
+                                                                    min_place_rank=26)
 
                         # Si échec sur adresse intersection (Angle X et Y / X, Y)
                         # → essayer chaque composant séparément
@@ -5334,7 +5388,8 @@ def process_missing_invaders(missing_file, output_file, searcher, city_filter=No
                                 else:
                                     _try = _part + _cp
                                 print(f"   📸 Retry composant: {_try[:50]}")
-                                geo = searcher.ocr_analyzer.geocode_address(_try, city_code=city_code)
+                                geo = searcher.ocr_analyzer.geocode_address(_try, city_code=city_code,
+                                                                            min_place_rank=26)
                                 if geo and geo.get('lat'):
                                     break
 

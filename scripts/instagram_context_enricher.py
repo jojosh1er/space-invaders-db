@@ -384,6 +384,25 @@ def _nominatim_query(address: str, city_code: str = 'PA') -> dict | None:
 
 
 
+class InstagramBlocked(RuntimeError):
+    """
+    Instagram refuse la recherche par hashtag. Ce n'est PAS un hashtag vide :
+    le batch doit s'arreter au lieu de compter des « aucun post ».
+
+    Constate le 19/12/2026 : l'API repond HTTP 200 avec un corps
+    {"status": "fail", "message": "Une erreur s'est produite..."}, et la
+    recherche via instagrapi renvoie 0 resultat meme pour #paris, alors que
+    la session est valide (--login-test OK). Le script lisait ces reponses
+    comme des hashtags vides depuis une date inconnue (dernier fetch avec
+    posts dans instagram_cache.json : 04/07/2026).
+    """
+
+
+# Hashtag de controle : s'il ne renvoie rien, c'est la recherche qui est
+# bloquee, pas l'absence de posts.
+CANARY_HASHTAG = "paris"
+
+
 def _web_search_hashtag(session_id: str, hashtag: str, limit: int):
     """
     Recherche les posts d'un hashtag via l'API web Instagram (sessionid cookie).
@@ -475,6 +494,10 @@ def _web_search_hashtag(session_id: str, hashtag: str, limit: int):
             print(f"  ℹ️  API sections {tab}: HTTP {resp.status_code}")
             if resp.status_code == 200:
                 data = resp.json()
+                if data.get("status") == "fail":
+                    raise InstagramBlocked(
+                        f"#{hashtag} ({tab}) : réponse status=fail "
+                        f"« {str(data.get('message', ''))[:80]} »")
                 for section in data.get("sections", []):
                     for layout_content in section.get("layout_content", {}).get("medias", []):
                         m = layout_content.get("media", {})
@@ -484,6 +507,8 @@ def _web_search_hashtag(session_id: str, hashtag: str, limit: int):
                                 break
             elif resp.status_code in (400, 401, 403):
                 print(f"     Réponse: {resp.text[:200]}")
+        except InstagramBlocked:
+            raise
         except Exception as e:
             print(f"  ⚠️  API sections {tab} échouée: {e}")
 
@@ -892,6 +917,25 @@ def run_batch(args):
 
     cl = get_client()
 
+    # Controle prealable : un hashtag tres frequente doit renvoyer des posts.
+    # Sinon la recherche est bloquee et tout le batch produirait de faux
+    # « aucun post ». Fait aussi en --dry-run : c'est son interet.
+    if candidates:
+        print(f"🧪 Contrôle : recherche #{CANARY_HASHTAG}…")
+        try:
+            canary = _web_search_hashtag(os.getenv("IG_SESSION_ID", ""), CANARY_HASHTAG, 3)
+        except InstagramBlocked as e:
+            canary, why = [], str(e)
+        else:
+            why = "0 post renvoyé"
+        if not canary:
+            print(f"\n⛔ Recherche par hashtag bloquée pour ce compte ({why}).")
+            print("   Rien n'a été modifié (master et cache intacts).")
+            print("   La session peut être valide (--login-test) : c'est la recherche")
+            print("   automatisée qui est refusée. Réessayer plus tard.")
+            return
+        print(f"   ✅ #{CANARY_HASHTAG} : {len(canary)} posts — recherche opérationnelle\n")
+
     stats = {'total': len(candidates), 'skipped_cache': 0, 'no_posts': 0,
              'vision_ok': 0, 'updated_master': 0, 'errors': 0}
 
@@ -930,6 +974,14 @@ def run_batch(args):
         # Scrape Instagram
         try:
             posts = fetch_invader_posts(cl, inv_id)
+        except InstagramBlocked as e:
+            # Blocage survenu en cours de batch : on s'arrete sans enregistrer
+            # de faux « aucun post » pour cet invader ni pour les suivants.
+            print(f"  ⛔ Recherche bloquée en cours de batch : {e}")
+            print(f"     Arrêt — les invaders restants ne sont pas marqués.")
+            stats['errors'] += 1
+            stats['blocked'] = True
+            break
         except Exception as e:
             print(f"  ❌ Erreur scraping : {e}")
             stats['errors'] += 1
@@ -1155,6 +1207,8 @@ def run_batch(args):
     print(f"  Vision OK          : {stats['vision_ok']}")
     print(f"  Master mis à jour  : {stats['updated_master']}")
     print(f"  Erreurs            : {stats['errors']}")
+    if stats.get('blocked'):
+        print(f"  ⛔ Batch interrompu : recherche par hashtag bloquée par Instagram")
     if not args.dry_run:
         print(f"\n  📁 Cache Instagram : {cache_json_path}")
 
