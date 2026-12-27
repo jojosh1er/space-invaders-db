@@ -10617,16 +10617,16 @@
     "lat": "46.2039835668",
     "lng": "6.1364370061",
     "points": "10",
-    "status": "OK",
+    "status": "destroyed",
     "image_invader": "https://www.invader-spotter.art/grosplan/GNV/GNV_01-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/GNV/GNV_01-avril2026.jpg",
     "city": "GNV",
     "landing_date": "18/09/2000",
-    "status_date": "avril 2026",
-    "status_source": "Instagram",
-    "status_updated": "2026-05-03T05:22:11.125722",
-    "previous_status": "destroyed",
-    "previous_status_date": "juillet 2024",
+    "status_date": "décembre 2025",
+    "status_source": "report",
+    "status_updated": "2026-12-27T12:54:17.910544",
+    "previous_status": "OK",
+    "previous_status_date": "avril 2026",
     "geo_source": "flashinvaders",
     "geo_confidence": "high"
   },
@@ -10738,16 +10738,16 @@
     "lat": "46.2000603658",
     "lng": "6.1429088043",
     "points": "10",
-    "status": "a little damaged",
+    "status": "damaged",
     "image_invader": "https://www.invader-spotter.art/grosplan/GNV/GNV_08-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/GNV/GNV_08-avril2026.jpg",
     "city": "GNV",
     "landing_date": "19/09/2000",
-    "status_date": "juillet 2026",
+    "status_date": "décembre 2026",
     "status_source": "report",
-    "status_updated": "2026-07-05T09:06:00.538969",
-    "previous_status": "OK",
-    "previous_status_date": "avril 2026",
+    "status_updated": "2026-12-27T12:54:17.910592",
+    "previous_status": "a little damaged",
+    "previous_status_date": "juillet 2026",
     "geo_source": "flashinvaders",
     "geo_confidence": "high"
   },
@@ -20152,10 +20152,10 @@
     "points": 50,
     "status": "OK",
     "image_invader": "https://www.invader-spotter.art/grosplan/LDN/LDN_175-grosplan.png",
-    "image_lieu": "https://www.invader-spotter.art/photos/LDN/LDN_175-mai2026.jpg",
+    "image_lieu": "https://www.invader-spotter.art/photos/LDN/LDN_175-decembre2026.jpg",
     "city": "LDN",
     "landing_date": "08/12/2025",
-    "status_date": "mai 2026",
+    "status_date": "décembre 2026",
     "status_source": "report",
     "geo_source": "flashinvaders",
     "geo_confidence": "high"
@@ -20967,14 +20967,18 @@
     "lat": "51.5138486472",
     "lng": "-0.2035155695",
     "points": "10",
-    "status": "a little damaged",
+    "status": "destroyed",
     "image_invader": "https://www.invader-spotter.art/grosplan/LDN/LDN_053-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/LDN/LDN_053-mai2017.jpg",
     "city": "LDN",
     "landing_date": "03/05/2003",
-    "status_date": "mai 2025",
+    "status_date": "décembre 2026",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "a little damaged",
+    "previous_status_date": "mai 2025",
+    "status_updated": "2026-12-27T12:54:17.914303",
+    "status_source": "report"
   },
   {
     "id": "LDN_54",
@@ -23464,15 +23468,18 @@
     "lat": "53.473925289",
     "lng": "-2.2402671381",
     "points": "20",
-    "status": "OK",
+    "status": "a little damaged",
     "image_invader": "https://www.invader-spotter.art/grosplan/MAN/MAN_05-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/MAN/MAN_05-mai2017.jpg",
     "city": "MAN",
     "landing_date": "21/06/2004",
-    "status_date": "octobre 2019",
-    "status_source": "report",
+    "status_date": "novembre 2026",
+    "status_source": "FlashInvaders",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "OK",
+    "previous_status_date": "octobre 2019",
+    "status_updated": "2026-12-27T12:54:17.915236"
   },
   {
     "id": "MAN_06",
@@ -23542,15 +23549,18 @@
     "lat": "53.4813199886",
     "lng": "-2.2348963998",
     "points": "20",
-    "status": "a little damaged",
+    "status": "damaged",
     "image_invader": "https://www.invader-spotter.art/grosplan/MAN/MAN_10-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/MAN/MAN_10-mai2017.jpg",
     "city": "MAN",
     "landing_date": "22/06/2004",
-    "status_date": "mars 2022",
-    "status_source": "report",
+    "status_date": "novembre 2026",
+    "status_source": "FlashInvaders",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "a little damaged",
+    "previous_status_date": "mars 2022",
+    "status_updated": "2026-12-27T12:54:17.915266"
   },
   {
     "id": "MAN_11",
@@ -23587,15 +23597,18 @@
     "lat": "53.4824680627",
     "lng": "-2.2366190289",
     "points": "20",
-    "status": "OK",
+    "status": "a little damaged",
     "image_invader": "https://www.invader-spotter.art/grosplan/MAN/MAN_13-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/MAN/MAN_13-mai2017.jpg",
     "city": "MAN",
     "landing_date": "23/06/2004",
-    "status_date": "octobre 2019",
+    "status_date": "juin 2025",
     "status_source": "report",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "OK",
+    "previous_status_date": "octobre 2019",
+    "status_updated": "2026-12-27T12:54:17.915285"
   },
   {
     "id": "MAN_14",
@@ -23783,15 +23796,18 @@
     "lat": "53.4745724407",
     "lng": "-2.2506521092",
     "points": "30",
-    "status": "OK",
+    "status": "a little damaged",
     "image_invader": "https://www.invader-spotter.art/grosplan/MAN/MAN_26-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/MAN/MAN_26-mai2017.jpg",
     "city": "MAN",
     "landing_date": "25/06/2004",
-    "status_date": "octobre 2019",
+    "status_date": "juin 2025",
     "status_source": "report",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "OK",
+    "previous_status_date": "octobre 2019",
+    "status_updated": "2026-12-27T12:54:17.915358"
   },
   {
     "id": "MAN_27",
@@ -23828,15 +23844,18 @@
     "lat": "53.4739327015",
     "lng": "-2.2479712125",
     "points": "10",
-    "status": "OK",
+    "status": "a little damaged",
     "image_invader": "https://www.invader-spotter.art/grosplan/MAN/MAN_29-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/MAN/MAN_29-mars2022.jpg",
     "city": "MAN",
     "landing_date": "25/06/2004",
-    "status_date": "mars 2022",
+    "status_date": "juin 2025",
     "status_source": "report",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "OK",
+    "previous_status_date": "mars 2022",
+    "status_updated": "2026-12-27T12:54:17.915385"
   },
   {
     "id": "MAN_30",
@@ -28272,7 +28291,7 @@
     "image_lieu": "https://www.invader-spotter.art/photos/MPL/MPL_19-septembre2019.jpg",
     "city": "MPL",
     "landing_date": "05/08/1999",
-    "status_date": "juillet 2025",
+    "status_date": "décembre 2026",
     "status_source": "report",
     "previous_status": "a little damaged",
     "previous_status_date": "juillet 2025",
@@ -29577,10 +29596,10 @@
     "points": "20",
     "status": "damaged",
     "image_invader": "https://www.invader-spotter.art/grosplan/NIM/NIM_01-grosplan.png",
-    "image_lieu": "https://www.invader-spotter.art/photos/NIM/NIM_01-juin2025.jpg",
+    "image_lieu": "https://www.invader-spotter.art/photos/NIM/NIM_01-decembre2026.jpg",
     "city": "NIM",
     "landing_date": "23/09/2004",
-    "status_date": "juin 2025",
+    "status_date": "décembre 2026",
     "status_source": "report",
     "geo_source": "flashinvaders",
     "geo_confidence": "high"
@@ -42870,15 +42889,18 @@
     "lat": "48.86154",
     "lng": "2.35648",
     "points": 50,
-    "status": "OK",
+    "status": "destroyed",
     "image_invader": "https://www.invader-spotter.art/grosplan/PA/PA_1552-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/PA/PA_1552-septembre2025.jpg",
     "city": "PA",
     "landing_date": "11/09/2025",
-    "status_date": "septembre 2025",
+    "status_date": "décembre 2026",
     "status_source": "report",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "OK",
+    "previous_status_date": "septembre 2025",
+    "status_updated": "2026-12-27T12:54:17.922239"
   },
   {
     "id": "PA_1553",
@@ -47313,17 +47335,18 @@
     "lat": "48.8583536733",
     "lng": "2.4152448384",
     "points": "10",
-    "status": "OK",
+    "status": "destroyed",
     "image_invader": "https://www.invader-spotter.art/grosplan/PA/PA_0419-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/photos/PA/PA_0419-octobre2021.jpg",
     "city": "PA",
     "landing_date": "10/07/2001",
-    "status_date": "octobre 2025",
-    "status_source": "Instagram",
-    "previous_status": "destroyed",
+    "status_date": "décembre 2026",
+    "status_source": "report",
+    "previous_status": "OK",
     "previous_status_date": "octobre 2025",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "status_updated": "2026-12-27T12:54:17.923885"
   },
   {
     "id": "PA_42",
@@ -61740,7 +61763,9 @@
     "landing_date": "05/08/2012",
     "geo_source": "city_center",
     "geo_confidence": "low",
-    "location_unknown": true
+    "location_unknown": true,
+    "geo_search_exhausted": true,
+    "geo_search_date": "2026-12-27T12:56:59.023883"
   },
   {
     "id": "SPACE_02",
@@ -65804,8 +65829,8 @@
     "image_lieu": "https://www.invader-spotter.art/photos/WN/WN_08-aout2018.jpg",
     "city": "WN",
     "landing_date": "08/06/2006",
-    "status_date": "juillet 2022",
-    "status_source": "FlashInvaders",
+    "status_date": "février 2023",
+    "status_source": "report",
     "geo_source": "flashinvaders",
     "geo_confidence": "high"
   },
@@ -66036,15 +66061,18 @@
     "lat": "48.2091987224",
     "lng": "16.3765870803",
     "points": "20",
-    "status": "OK",
+    "status": "damaged",
     "image_invader": "https://www.invader-spotter.art/grosplan/WN/WN_23-grosplan.png",
     "image_lieu": "https://www.invader-spotter.art/images/WN/WN_23-archive.jpg",
     "city": "WN",
     "landing_date": "12/06/2006",
-    "status_date": "octobre 2021",
-    "status_source": "Live FlashInvaders",
+    "status_date": "avril 2026",
+    "status_source": "FlashInvaders",
     "geo_source": "flashinvaders",
-    "geo_confidence": "high"
+    "geo_confidence": "high",
+    "previous_status": "OK",
+    "previous_status_date": "octobre 2021",
+    "status_updated": "2026-12-27T12:54:17.931364"
   },
   {
     "id": "WN_24",
@@ -66103,7 +66131,7 @@
     "image_lieu": "https://www.invader-spotter.art/images/WN/WN_27-archive.jpg",
     "city": "WN",
     "landing_date": "13/06/2006",
-    "status_date": "octobre 2021",
+    "status_date": "octobre 2023",
     "status_source": "Live FlashInvaders",
     "geo_source": "flashinvaders",
     "geo_confidence": "high"
@@ -68854,9 +68882,7 @@
     "geo_confidence": "low",
     "location_unknown": true,
     "geo_search_exhausted": true,
-    "geo_search_date": "2026-12-20T11:53:30.333782",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093656"
+    "geo_search_date": "2026-12-27T12:56:59.023900"
   },
   {
     "id": "LAP_60",
@@ -68903,9 +68929,7 @@
     "geo_confidence": "low",
     "location_unknown": true,
     "geo_search_exhausted": true,
-    "geo_search_date": "2026-12-20T11:53:31.334020",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093671"
+    "geo_search_date": "2026-12-27T12:56:59.023906"
   },
   {
     "id": "LAP_32",
@@ -68936,9 +68960,7 @@
     "geo_confidence": "low",
     "location_unknown": true,
     "geo_search_exhausted": true,
-    "geo_search_date": "2026-12-20T11:53:32.334248",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093677"
+    "geo_search_date": "2026-12-27T12:56:59.023912"
   },
   {
     "id": "LAP_88",
@@ -69002,11 +69024,7 @@
     "status_source": "report",
     "geo_source": "ocr",
     "geo_confidence": "medium",
-    "location_unknown": false,
-    "address": "eer ee ies Soe ees ter, Bermuda",
-    "geo_search_exhausted": false,
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093682"
+    "address": "eer ee ies Soe ees ter, Bermuda"
   },
   {
     "id": "BDA_04",
@@ -69070,12 +69088,7 @@
     "status_source": "report",
     "geo_source": "vision",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "address": "Middle Road, Southampton, Bermuda",
-    "geo_search_exhausted": false,
-    "geo_hint": "cross-check: 7.9km du quartier Southampton Parish | quartier probable: Southampton Parish",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093686"
+    "address": "Middle Road, Southampton, Bermuda"
   },
   {
     "id": "BDA_08",
@@ -69093,10 +69106,8 @@
     "geo_confidence": "low",
     "location_unknown": true,
     "address": "eI aaa ana AUT ANB ver, Bermuda",
-    "geo_search_exhausted": false,
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093689",
-    "geo_hint": "OCR illisible (\"eI aaa ana AUT ANB ver\") geocode au niveau pays : position non fiable"
+    "geo_search_exhausted": true,
+    "geo_search_date": "2026-12-27T12:56:59.023918"
   },
   {
     "id": "BDA_09",
@@ -69128,12 +69139,7 @@
     "status_source": "report",
     "geo_source": "vision",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "address": "Hamilton, Bermuda",
-    "geo_search_exhausted": false,
-    "geo_hint": "cross-check: 1.4km du quartier Hamilton Parish | quartier probable: Hamilton Parish",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093692"
+    "address": "Hamilton, Bermuda"
   },
   {
     "id": "BDA_11",
@@ -69149,12 +69155,7 @@
     "status_source": "report",
     "geo_source": "vision",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "address": "St. George's, Bermuda",
-    "geo_search_exhausted": false,
-    "geo_hint": "cross-check: 10.5km du quartier St. George's Parish | quartier probable: St. George's Parish",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093696"
+    "address": "St. George's, Bermuda"
   },
   {
     "id": "BDA_12",
@@ -69330,12 +69331,7 @@
     "status_source": "report",
     "geo_source": "vision",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "address": "Hamilton, Bermuda",
-    "geo_search_exhausted": false,
-    "geo_hint": "quartier probable: Hamilton Parish ou Pembroke, Bermuda",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093699"
+    "address": "Hamilton, Bermuda"
   },
   {
     "id": "BDA_23",
@@ -69351,12 +69347,7 @@
     "status_source": "report",
     "geo_source": "vision",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "address": "King's Square, St. George's, Bermuda",
-    "geo_search_exhausted": false,
-    "geo_hint": "cross-check: 2.2km du quartier St. George's | quartier probable: St. George's",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093702"
+    "address": "King's Square, St. George's, Bermuda"
   },
   {
     "id": "BDA_24",
@@ -69388,12 +69379,7 @@
     "status_source": "report",
     "geo_source": "vision",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "address": "Hamilton, Bermuda",
-    "geo_search_exhausted": false,
-    "geo_hint": "cross-check: 0.0km du quartier Hamilton | quartier probable: Hamilton",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093705"
+    "address": "Hamilton, Bermuda"
   },
   {
     "id": "BDA_26",
@@ -69441,12 +69427,7 @@
     "status_source": "report",
     "geo_source": "vision_district",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "address": "~Smith's Parish, Bermuda",
-    "geo_search_exhausted": false,
-    "geo_hint": "Railway Trail bridge over North Shore Road, Smith's, Bermuda | quartier: Smith's Parish | Pont piétonnier métallique type Bailey bridge enjambant une route, piliers en bé | repère: Bailey Bridge (Railway Trail pedestrian bridge)",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093708"
+    "address": "~Smith's Parish, Bermuda"
   },
   {
     "id": "BDA_29",
@@ -69590,12 +69571,7 @@
     "status_source": "report",
     "geo_source": "vision",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "address": "Pitts Bay Road, Pembroke, Hamilton, Bermuda",
-    "geo_search_exhausted": false,
-    "geo_hint": "cross-check: 1.9km du quartier Hamilton, Pembroke Parish | quartier probable: Hamilton, Pembroke Parish",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093711"
+    "address": "Pitts Bay Road, Pembroke, Hamilton, Bermuda"
   },
   {
     "id": "BDA_38",
@@ -69691,12 +69667,7 @@
     "status_source": "Instagram",
     "geo_source": "vision",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "address": "Royal Naval Dockyard, Sandys, Bermuda",
-    "geo_search_exhausted": false,
-    "geo_hint": "cross-check: 6.1km du quartier Hamilton Harbour | quartier probable: Hamilton Harbour",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093714"
+    "address": "Royal Naval Dockyard, Sandys, Bermuda"
   },
   {
     "id": "BDA_44",
@@ -69728,12 +69699,7 @@
     "status_source": "report",
     "geo_source": "vision_district",
     "geo_confidence": "low",
-    "location_unknown": false,
-    "address": "~Pembroke, Hamilton, Bermuda",
-    "geo_search_exhausted": false,
-    "geo_hint": "1609 Bar & Restaurant, 76 Pitts Bay Road, Pembroke HM 08 | quartier: Pembroke, Hamilton | Architecture moderne tropicale, façade blanche épurée, palmiers | enseigne: 1609 Bar & Restaurant | repère: 1609 Bar & Restaurant (Hamilton Princess Hotel)",
-    "preserved": true,
-    "preserved_date": "2026-12-20T12:06:14.093718"
+    "address": "~Pembroke, Hamilton, Bermuda"
   },
   {
     "id": "BDA_46",
@@ -69780,14 +69746,7 @@
     "status_date": "décembre 2026",
     "geo_source": "manual",
     "geo_confidence": "high",
-    "address": "37 Avenue Duquesne, 75007 Paris",
-    "geo_locked": true,
-    "geo_lock_date": "2026-12-21T11:36:09.447419",
-    "geo_lock_reason": "manual_csv",
-    "location_unknown": false,
-    "geo_search_exhausted": false,
-    "address_previous": "Avenue Duquesne, 75007 Paris × Avenue de Lowendal, 75007 Paris",
-    "address_source": "manual"
+    "address": "37 Avenue Duquesne, 75007 Paris"
   },
   {
     "id": "PA_1600",
@@ -69802,14 +69761,7 @@
     "status_date": "décembre 2026",
     "geo_source": "manual",
     "geo_confidence": "high",
-    "address": "21 Rue François Miron, 75004 Paris",
-    "geo_locked": true,
-    "geo_lock_date": "2026-12-21T11:36:09.447436",
-    "geo_lock_reason": "manual_csv",
-    "location_unknown": false,
-    "geo_search_exhausted": false,
-    "address_previous": "Rue François Miron, 75004 Paris",
-    "address_source": "manual"
+    "address": "21 Rue François Miron, 75004 Paris"
   },
   {
     "id": "PA_1601",
@@ -69824,13 +69776,6 @@
     "status_date": "décembre 2026",
     "geo_source": "manual",
     "geo_confidence": "high",
-    "address": "6 Rue de Jouy, 75004 Paris",
-    "geo_locked": true,
-    "geo_lock_date": "2026-12-21T11:36:09.447441",
-    "geo_lock_reason": "manual_csv",
-    "location_unknown": false,
-    "geo_search_exhausted": false,
-    "address_previous": "Rue de Sévigné, 75004 Paris",
-    "address_source": "manual"
+    "address": "6 Rue de Jouy, 75004 Paris"
   }
 ]
